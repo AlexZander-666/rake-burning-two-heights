@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and identify the proof version."
+title: "齿长相差至多一的耙树的闭球覆盖"
+version: "1.0.0"
+authors:
+  - family-names: Zuo
+    given-names: Bowen
+    affiliation: East China University of Science and Technology
+    email: blackwhitez246@gmail.com
+  - family-names: Luo
+    given-names: Xiaojuan
+    affiliation: East China University of Science and Technology
+    email: luoxj@ecust.edu.cn
+repository-code: "https://github.com/AlexZander-666/rake-burning-two-heights"
+license: Apache-2.0
