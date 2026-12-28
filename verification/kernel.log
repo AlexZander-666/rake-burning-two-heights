@@ -1,0 +1,125 @@
+$ leanchecker --verbose Rake.Model
+replaying Rake.Model
+exit 0
+$ leanchecker --verbose Rake.Forest
+replaying Rake.Forest
+exit 0
+$ leanchecker --verbose Rake.Slide
+replaying Rake.Slide
+exit 0
+$ leanchecker --verbose Rake.Radius
+replaying Rake.Radius
+exit 0
+$ leanchecker --verbose Rake.Strip
+replaying Rake.Strip
+exit 0
+$ leanchecker --verbose Rake.Trim
+replaying Rake.Trim
+exit 0
+$ leanchecker --verbose Rake.Bridge
+replaying Rake.Bridge
+exit 0
+$ leanchecker --verbose Rake.Zig
+replaying Rake.Zig
+exit 0
+$ leanchecker --verbose Rake.Pair
+replaying Rake.Pair
+exit 0
+$ leanchecker --verbose Rake.Embed
+replaying Rake.Embed
+exit 0
+$ leanchecker --verbose Rake.DirectOne
+replaying Rake.DirectOne
+exit 0
+$ leanchecker --verbose Rake.DirectTwo
+replaying Rake.DirectTwo
+exit 0
+$ leanchecker --verbose Rake.Direct
+replaying Rake.Direct
+exit 0
+$ leanchecker --verbose Rake.Path
+replaying Rake.Path
+exit 0
+$ leanchecker --verbose Rake.Join
+replaying Rake.Join
+exit 0
+$ leanchecker --verbose Rake.Uniform
+replaying Rake.Uniform
+exit 0
+$ leanchecker --verbose Rake.Prefix
+replaying Rake.Prefix
+exit 0
+$ leanchecker --verbose Rake.Normalize
+replaying Rake.Normalize
+exit 0
+$ leanchecker --verbose Rake.Short
+replaying Rake.Short
+exit 0
+$ leanchecker --verbose Rake.NoGap
+replaying Rake.NoGap
+exit 0
+$ leanchecker --verbose Rake.EndCut
+replaying Rake.EndCut
+exit 0
+$ leanchecker --verbose Rake.Layout
+replaying Rake.Layout
+exit 0
+$ leanchecker --verbose Rake.Order
+replaying Rake.Order
+exit 0
+$ leanchecker --verbose Rake.Loan
+replaying Rake.Loan
+exit 0
+$ leanchecker --verbose Rake.Wide
+replaying Rake.Wide
+exit 0
+$ leanchecker --verbose Rake.Mixed
+replaying Rake.Mixed
+exit 0
+$ leanchecker --verbose Rake.Combine
+replaying Rake.Combine
+exit 0
+$ leanchecker --verbose Rake.Arms
+replaying Rake.Arms
+exit 0
+$ leanchecker --verbose Rake.Narrow
+replaying Rake.Narrow
+exit 0
+$ leanchecker --verbose Rake
+replaying Rake.Zig
+replaying Rake.Slide
+replaying Rake.DirectOne
+replaying Rake.Direct
+replaying Rake.Layout
+replaying Rake.Forest
+replaying Rake.Path
+replaying Rake.Combine
+replaying Rake.Normalize
+replaying Rake.NoGap
+replaying Rake.Pair
+replaying Rake.Arms
+replaying Rake.Order
+replaying Rake.Loan
+replaying Rake.Embed
+replaying Rake.Bridge
+replaying Rake.Trim
+replaying Rake.DirectTwo
+replaying Rake.Model
+replaying Rake.Short
+replaying Rake.Strip
+replaying Rake.Wide
+replaying Rake.Mixed
+replaying Rake.EndCut
+replaying Rake.Narrow
+replaying Rake.Radius
+replaying Rake.Uniform
+replaying Rake.Join
+replaying Rake.Prefix
+replaying Rake
+exit 0
+$ leanchecker --verbose Contract
+replaying Contract
+exit 0
+$ leanchecker --verbose Audit
+replaying Audit
+exit 0

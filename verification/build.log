@@ -1,0 +1,2764 @@
+$ lean --version
+Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+exit 0
+$ lake --version
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Model.olean Rake/Model.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Forest.olean Rake/Forest.lean
+'Rake.Forest.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Slide.olean Rake/Slide.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Radius.olean Rake/Radius.lean
+'Rake.Radius.mem_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.cost_append' depends on axioms: [propext]
+'Rake.Radius.cost_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.cost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.Fits.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.Fits.lower_inj' depends on axioms: [propext]
+'Rake.Radius.Fits.upper_inj' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.Fits.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.Fits.pair_cap' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.Fits.used_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.Fits.rem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.Fits.nodup_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.Fits.length_rem' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.Fits.cost_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.Fits.at_K' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.suffix_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.suffix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.room_of_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.j_le' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.j_shift' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.trim_fits' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.trim_lt' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.trim_tooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.trim_count' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.trim_small' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.trim_height' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.trim_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.full_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.trim_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_eq' depends on axioms: [propext]
+'Rake.Radius.q_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.trim_recur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.trim_recur_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.K_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.trim_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.trim_reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.trim_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.tight_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.prefix_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.borrow_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.borrow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.borrow_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.nonadjacent' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.all_short' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.teeth_count' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.actual_trim' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.teeth_split' depends on axioms: [propext]
+'Rake.Radius.borrow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.borrow_two_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_base' depends on axioms: [propext, Quot.sound]
+'Rake.Radius.q_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_prefix_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.q_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.borrowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Radius.trim_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Strip.olean Rake/Strip.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Trim.olean Rake/Trim.lean
+'Rake.partial_iff_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.cut_legal' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.cut_height' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.cut_order' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.cut_subset' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.outside' does not depend on any axioms
+'Rake.Trim.pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.pair_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.rest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.tooth_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.order_lower' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.cut_sub' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.lift_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.lift_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.long_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.reduced_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.long_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.after_loan_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.no_gap' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.full_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.eps_le' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.after_loan_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.near_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.order_pos' depends on axioms: [propext, Quot.sound]
+'Rake.Trim.short_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.all_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.after_loan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.short_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.all_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Trim.target_of_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Bridge.olean Rake/Bridge.lean
+'Rake.Strip.total_succ' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.total_const' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.total_zero' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.total_add' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.total_comm' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.total_single' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.column_gate' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.column_plain' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.flatten_sum' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.flatten_length' depends on axioms: [propext]
+'Rake.Strip.flatten_nonempty' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.flatten_mass' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.flatten_get' depends on axioms: [propext]
+'Rake.Strip.flatten_vertex' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.flatten_small_iff' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.flatten_small' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.flatten_plan' depends on axioms: [propext, Quot.sound]
+'Rake.Strip.toShort' depends on axioms: [propext, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Zig.olean Rake/Zig.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Pair.olean Rake/Pair.lean
+'Rake.Pair.dist_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Single.covered' does not depend on any axioms
+'Rake.Pair.orient_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.orient_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.obstructed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.small_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.zero_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.wide_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.unique_index' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.trim_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.gate_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.gate_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.gate_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Chart.axis' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Chart.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Chart.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Chart.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Embed.olean Rake/Embed.lean
+'Rake.Pair.Embed.Segment.join_left' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.Segment.join_right' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.Segment.has_left' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.Segment.has_right' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.Segment.has_rev' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.via_arm' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.layout' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.sort_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Embed.two_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Embed.adjacent' depends on axioms: [propext]
+'Rake.Pair.Embed.two_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Embed.gate_separation' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.interval_gates' depends on axioms: [propext, Quot.sound]
+'Rake.Pair.Embed.two_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Embed.one_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Pair.Embed.one_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/DirectOne.olean Rake/DirectOne.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/DirectTwo.olean Rake/DirectTwo.lean
+'Rake.DirectTwo.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.DirectTwo.root' depends on axioms: [propext, Quot.sound]
+'Rake.DirectTwo.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.DirectTwo.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.DirectTwo.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Direct.olean Rake/Direct.lean
+'Rake.Direct.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Path.olean Rake/Path.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Join.olean Rake/Join.lean
+'Rake.Join.loose' does not depend on any axioms
+'Rake.Join.flip_spine' depends on axioms: [propext, Quot.sound]
+'Rake.Join.flip_bits' depends on axioms: [propext, Quot.sound]
+'Rake.Join.flip_order' depends on axioms: [propext, Quot.sound]
+'Rake.Join.flip_gate' depends on axioms: [propext, Quot.sound]
+'Rake.Join.flip_vertex' depends on axioms: [propext, Quot.sound]
+'Rake.Join.unflip_vertex' depends on axioms: [propext, Quot.sound]
+'Rake.Join.flip_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.loose_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.back_bits' depends on axioms: [propext, Quot.sound]
+'Rake.Join.back_loose' depends on axioms: [propext, Quot.sound]
+'Rake.Join.gap_split' depends on axioms: [propext, Quot.sound]
+'Rake.Join.back_order' depends on axioms: [propext, Quot.sound]
+'Rake.Join.back_spine' depends on axioms: [propext, Quot.sound]
+'Rake.Join.back_gate' depends on axioms: [propext, Quot.sound]
+'Rake.Join.back_image' depends on axioms: [propext, Quot.sound]
+'Rake.Join.back_preimage' depends on axioms: [propext, Quot.sound]
+'Rake.Join.shift_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.rear_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.end_spine' depends on axioms: [propext, Quot.sound]
+'Rake.Join.end_order' depends on axioms: [propext, Quot.sound]
+'Rake.Join.past' depends on axioms: [propext, Quot.sound]
+'Rake.Join.done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.tail_flat' depends on axioms: [propext, Quot.sound]
+'Rake.Join.tail_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.paid_back' depends on axioms: [propext, Quot.sound]
+'Rake.Join.join_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.join_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.prefix_sum' depends on axioms: [propext, Quot.sound]
+'Rake.Join.debit_formula' depends on axioms: [propext, Quot.sound]
+'Rake.Join.off_uniform' depends on axioms: [propext, Quot.sound]
+'Rake.Join.debit_uniform' depends on axioms: [propext, Quot.sound]
+'Rake.Join.off_zero' depends on axioms: [propext, Quot.sound]
+'Rake.Join.debit_zero' depends on axioms: [propext, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Uniform.olean Rake/Uniform.lean
+'Rake.Uniform.project' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.Band.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Uniform.Band.pair' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.Band.single' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.left_eq' depends on axioms: [propext]
+'Rake.Uniform.right_eq' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.inside' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.exact_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Uniform.pad_spine' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.gate_range' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Uniform.prefixBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Uniform.Band.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Uniform.reaches' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Uniform.height_le' depends on axioms: [propext, Quot.sound]
+'Rake.Uniform.q_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Uniform.q_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Prefix.olean Rake/Prefix.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Normalize.olean Rake/Normalize.lean
+'Rake.Strip.Left.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Strip.Left.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Strip.Left.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Strip.Left.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Strip.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Short.olean Rake/Short.lean
+'Rake.Strip.all_strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Strip.height_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/NoGap.olean Rake/NoGap.lean
+'Rake.Join.front_band' does not depend on any axioms
+'Rake.Join.uniform_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.middle_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.one_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.one_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.low_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.low_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.lower_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Join.all_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/EndCut.olean Rake/EndCut.lean
+'Rake.EndCut.atX_ok' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.atX_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.in_block' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.first_debit' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.first_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.height_le' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.threshold' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.span_bound' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.bit_take' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.four_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.critical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.bit_pair' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.three_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.no_gap_legal' depends on axioms: [propext, Quot.sound]
+'Rake.EndCut.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.critical_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.EndCut.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Layout.olean Rake/Layout.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Order.olean Rake/Order.lean
+'Rake.Narrow.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.one_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Loan.olean Rake/Loan.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Wide.olean Rake/Wide.lean
+'Rake.Wide.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.safe_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.slot_inj' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.radii' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.pair_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.mid_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.combine' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.plan_one' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.room' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.pair_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.one_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.eq_cut' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.count_last' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.count_pair' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.last_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.final_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.odd_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.even_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.mid_eq' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.interior_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.left_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.right_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.grown' does not depend on any axioms
+'Rake.Wide.grow_inc' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.project' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.extend_inc' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.extend_cnt' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.uniform_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.all_long_count' depends on axioms: [propext, Quot.sound]
+'Rake.Wide.long_or_done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.short_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Wide.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Mixed.olean Rake/Mixed.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Combine.olean Rake/Combine.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Arms.olean Rake/Arms.lean
+'Rake.Arms.center_vertex' depends on axioms: [propext, Quot.sound]
+'Rake.Arms.center_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Arms.Positioned.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Arms.ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Arms.eq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Arms.forkLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Arms.leftSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Arms.eq12' depends on axioms: [propext, Quot.sound]
+'Rake.Arms.reachOfGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake/Narrow.olean Rake/Narrow.lean
+'Rake.Narrow.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.borrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.segment' depends on axioms: [propext, Quot.sound]
+'Rake.Narrow.reach_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.Work.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.threeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.threeFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.Narrow.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rake.olean Rake.lean
+'Rake.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.graph_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rake.all_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Contract.olean Contract.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Audit.olean Audit.lean
+Rake.Arms.Reach : Nat → Nat → Nat → Rake.Point → Prop
+'Rake.Arms.Reach' does not depend on any axioms
+@Rake.Arms.separation : ∀ {T : Rake.Tree} {i j : Fin T.n}, T.gate i < T.gate j → T.gate i + T.c + 1 ≤ T.gate j
+'Rake.Arms.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Arms.shape : ∀ {T : Rake.Tree} (i : Fin T.n) {p : Rake.Point},
+  T.vertex p →
+    (p.fst = T.gate i → p.snd ≤ T.height i) ∧
+      (p.snd = 0 ∨ p.fst = T.gate i ∨ p.fst + T.c + 1 ≤ T.gate i ∨ T.gate i + T.c + 1 ≤ p.fst)
+'Rake.Arms.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Arms.center : (T : Rake.Tree) → Fin T.n → Nat → Nat → Nat → Rake.Point
+'Rake.Arms.center' does not depend on any axioms
+Rake.Arms.Bounds : Nat → Nat → Nat → Nat → Nat → Prop
+'Rake.Arms.Bounds' does not depend on any axioms
+@Rake.Arms.center_vertex : ∀ {T : Rake.Tree} {i : Fin T.n} {L R r : Nat},
+  Rake.Arms.Bounds (T.height i) T.c L R r → T.vertex (Rake.Arms.center T i L R r)
+'Rake.Arms.center_vertex' depends on axioms: [propext, Quot.sound]
+@Rake.Arms.center_motion : ∀ {T : Rake.Tree} {i : Fin T.n} {L R r : Nat},
+  Rake.Arms.Bounds (T.height i) T.c L R r →
+    Rake.gap (Rake.Arms.center T i L R r).fst (T.gate i) ≤ T.c ∧
+      ((Rake.Arms.center T i L R r).snd = 0 ∨ (Rake.Arms.center T i L R r).fst = T.gate i)
+'Rake.Arms.center_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Arms.Positioned : Nat → Nat → Nat → Nat → Nat → Nat → Nat → Rake.Point → Prop
+'Rake.Arms.Positioned' does not depend on any axioms
+@Rake.Arms.center_pos : ∀ {T : Rake.Tree} {i : Fin T.n} {L R r : Nat},
+  Rake.Arms.Bounds (T.height i) T.c L R r →
+    Rake.Arms.Positioned (T.gate i) T.spine (T.height i) T.c L R r (Rake.Arms.center T i L R r)
+'Rake.Arms.center_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Arms.Positioned.covers : ∀ {T : Rake.Tree} {i : Fin T.n} {L R r : Nat} {z p : Rake.Point},
+  Rake.Arms.Positioned (T.gate i) T.spine (T.height i) T.c L R r z →
+    T.vertex p → Rake.Arms.Reach (T.gate i) L R p → Rake.dist z p ≤ r
+'Rake.Arms.Positioned.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Arms.Ball : (T : Rake.Tree) → Fin T.n → Nat → Nat → Nat → Prop
+'Rake.Arms.Ball' does not depend on any axioms
+@Rake.Arms.ball : ∀ {T : Rake.Tree} {i : Fin T.n} {L R r : Nat},
+  Rake.Arms.Bounds (T.height i) T.c L R r → Rake.Arms.Ball T i L R r
+'Rake.Arms.ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Arms.eq13 : ∀ {T : Rake.Tree} {i : Fin T.n} {L R r D : Nat},
+  1 ≤ T.m →
+    D + 1 ≤ T.m + T.c →
+      2 * r + 1 = T.m + T.c + D →
+        L + (T.eps i).toNat ≤ T.c + D → R + (T.eps i).toNat ≤ T.c + D → L + R ≤ 2 * r → Rake.Arms.Ball T i L R r
+'Rake.Arms.eq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Arms.forkLeft : ∀ {T : Rake.Tree} {i : Fin T.n} {L R r D : Nat},
+  T.c = 1 →
+    3 ≤ D →
+      D + 1 ≤ T.m + T.c →
+        2 * r + 1 = T.m + T.c + D →
+          L + (T.eps i).toNat ≤ T.c + D →
+            R + (T.eps i).toNat ≤ T.c + D → L + R ≤ 2 * r → 3 + R ≤ 2 * r → Rake.Arms.Ball T i (Max.max L 3) R r
+'Rake.Arms.forkLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Arms.leftSwap : ∀ {T : Rake.Tree} {L R r D rp rz : Nat},
+  T.a = 1 →
+    T.c = 1 →
+      ∀ (hn : 3 < T.n),
+        4 ≤ D →
+          D + 1 ≤ T.m + T.c →
+            2 * rp + 1 = T.m + T.c + 2 →
+              2 * rz + 1 = T.m + T.c →
+                2 * r + 1 = T.m + T.c + D →
+                  L + (T.eps ⟨3, hn⟩).toNat ≤ T.c + D →
+                    R + (T.eps ⟨3, hn⟩).toNat ≤ T.c + D →
+                      L + R ≤ 2 * r →
+                        ∃ zp zz z,
+                          T.vertex zp ∧
+                            T.vertex zz ∧
+                              T.vertex z ∧
+                                ∀ (p : Rake.Point),
+                                  T.vertex p →
+                                    p.fst ≤ 4 ∨ Rake.Arms.Reach 7 L R p →
+                                      Rake.dist zp p ≤ rp ∨ Rake.dist zz p ≤ rz ∨ Rake.dist z p ≤ r
+'Rake.Arms.leftSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Arms.eq12 : ∀ {g x d c D e η : Nat},
+  Rake.gap x g ≤ c ∧ d = 0 ∨ Rake.gap x g = c + 1 ∧ d < D + e - c - η → Rake.gap x g + d ≤ Max.max c (D + e - η)
+'Rake.Arms.eq12' depends on axioms: [propext, Quot.sound]
+@Rake.Arms.reachOfGap : ∀ {L R g : Nat} {p : Rake.Point},
+  (Rake.gap p.fst g + p.snd ≤ if p.fst < g then L else R) → Rake.Arms.Reach g L R p
+'Rake.Arms.reachOfGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.total : {n : Nat} → (Fin n → Nat) → Nat
+'Rake.Strip.total' does not depend on any axioms
+@Rake.Strip.total_succ : ∀ {n : Nat} (f : Fin (n + 1) → Nat),
+  Rake.Strip.total f = f 0 + Rake.Strip.total fun i => f i.succ
+'Rake.Strip.total_succ' depends on axioms: [propext, Quot.sound]
+Rake.Strip.total_const : ∀ (n a : Nat), (Rake.Strip.total fun x => a) = n * a
+'Rake.Strip.total_const' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.total_zero : ∀ {n : Nat} (f : Fin n → Nat), (∀ (i : Fin n), f i = 0) → Rake.Strip.total f = 0
+'Rake.Strip.total_zero' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.total_add : ∀ {n : Nat} (f g : Fin n → Nat),
+  (Rake.Strip.total fun i => f i + g i) = Rake.Strip.total f + Rake.Strip.total g
+'Rake.Strip.total_add' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.total_comm : ∀ {n m : Nat} (f : Fin n → Fin m → Nat),
+  (Rake.Strip.total fun i => Rake.Strip.total (f i)) = Rake.Strip.total fun j => Rake.Strip.total fun i => f i j
+'Rake.Strip.total_comm' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.total_single : ∀ {n : Nat} (f : Fin n → Nat) (i : Fin n),
+  (∀ (j : Fin n), j ≠ i → f j = 0) → Rake.Strip.total f = f i
+'Rake.Strip.total_single' depends on axioms: [propext, Quot.sound]
+Rake.Strip.column : Rake.Tree → Nat → Nat
+'Rake.Strip.column' does not depend on any axioms
+Rake.Strip.flatten : Rake.Tree → List Nat
+'Rake.Strip.flatten' does not depend on any axioms
+Rake.Strip.column_gate : ∀ (T : Rake.Tree) (i : Fin T.n), Rake.Strip.column T (T.gate i) = T.height i
+'Rake.Strip.column_gate' depends on axioms: [propext, Quot.sound]
+Rake.Strip.column_plain : ∀ (T : Rake.Tree) {x : Nat}, (¬∃ i, T.gate i = x) → Rake.Strip.column T x = 0
+'Rake.Strip.column_plain' depends on axioms: [propext, Quot.sound]
+Rake.Strip.flatten_sum : ∀ (T : Rake.Tree),
+  (Rake.Strip.flatten T).sum = T.n * (T.m - 1) + (List.ofFn fun i => (T.eps i).toNat).sum
+'Rake.Strip.flatten_sum' depends on axioms: [propext, Quot.sound]
+Rake.Strip.flatten_length : ∀ (T : Rake.Tree), (Rake.Strip.flatten T).length = T.spine
+'Rake.Strip.flatten_length' depends on axioms: [propext]
+@Rake.Strip.flatten_nonempty : ∀ {T : Rake.Tree}, T.legal → Rake.Strip.flatten T ≠ []
+'Rake.Strip.flatten_nonempty' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.flatten_mass : ∀ {T : Rake.Tree}, T.legal → Rake.Strip.mass (Rake.Strip.flatten T) = T.order
+'Rake.Strip.flatten_mass' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.flatten_get : ∀ {T : Rake.Tree} {x : Nat} (hx : x < (Rake.Strip.flatten T).length),
+  (Rake.Strip.flatten T)[x] = Rake.Strip.column T x
+'Rake.Strip.flatten_get' depends on axioms: [propext]
+Rake.Strip.flatten_vertex : ∀ (T : Rake.Tree) (p : Rake.Point), Rake.Strip.V (Rake.Strip.flatten T) p ↔ T.vertex p
+'Rake.Strip.flatten_vertex' depends on axioms: [propext, Quot.sound]
+Rake.Strip.flatten_small_iff : ∀ (T : Rake.Tree),
+  Rake.Strip.Small (Rake.Strip.flatten T) ↔ ∀ (i : Fin T.n), T.height i ≤ 2
+'Rake.Strip.flatten_small_iff' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.flatten_small : ∀ {T : Rake.Tree}, T.m ≤ 2 → Rake.Strip.Small (Rake.Strip.flatten T)
+'Rake.Strip.flatten_small' depends on axioms: [propext, Quot.sound]
+Rake.Strip.flatten_plan : ∀ (T : Rake.Tree) (rs : List Nat),
+  Rake.Strip.Plan (Rake.Strip.flatten T) rs ↔ Rake.PartialCovers T fun r => r ∈ rs
+'Rake.Strip.flatten_plan' depends on axioms: [propext, Quot.sound]
+Rake.Strip.toShort : Rake.Strip.Universal → Rake.Trim.ShortRule
+'Rake.Strip.toShort' depends on axioms: [propext, Quot.sound]
+Rake.middle : Rake.EndCut.After8 → Rake.Trim.MiddlePRule
+'Rake.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.reduction : Rake.Narrow.FrontRule → Rake.Narrow.BorrowRule → Rake.Narrow.ThreeRule → ∀ (k : Nat), Rake.Trim.P k
+'Rake.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Direct.room : ∀ (T : Rake.Tree) (k : Nat),
+  T.legal → T.order ≤ k * k → 2 ≤ k → 2 * k ≤ T.a + (T.m + 1) → 2 * T.n ≤ k
+'Rake.Direct.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Direct.cover : ∀ (T : Rake.Tree) (k : Nat),
+  T.legal → T.order ≤ k * k → 3 ≤ T.m → T.m ≤ 2 * k → 2 * k ≤ T.a + (T.m + 1) → Rake.Covers T k
+'Rake.Direct.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Direct.Setup : Rake.Tree → Nat → Prop
+'Rake.Direct.Setup' does not depend on any axioms
+Rake.Direct.h : Rake.Tree → Nat → Nat
+'Rake.Direct.h' does not depend on any axioms
+Rake.Direct.g : Rake.Tree → Nat → Nat
+'Rake.Direct.g' does not depend on any axioms
+Rake.Direct.R : Rake.Tree → Nat → Nat
+'Rake.Direct.R' does not depend on any axioms
+Rake.Direct.gain : Rake.Tree → Nat → Nat
+'Rake.Direct.gain' does not depend on any axioms
+Rake.Direct.sig : Rake.Tree → Nat → Nat
+'Rake.Direct.sig' does not depend on any axioms
+Rake.Direct.B : Rake.Tree → Nat → Nat
+'Rake.Direct.B' does not depend on any axioms
+Rake.Direct.L : Rake.Tree → Nat → Nat → Nat
+'Rake.Direct.L' does not depend on any axioms
+Rake.Direct.start : Rake.Tree → Nat → Nat → Nat
+'Rake.Direct.start' does not depend on any axioms
+Rake.Direct.wid : Rake.Tree → Nat → Nat → Nat
+'Rake.Direct.wid' does not depend on any axioms
+@Rake.Direct.Setup.hbnd : ∀ {T : Rake.Tree} {p : Nat},
+  Rake.Direct.Setup T p → ∀ {i : Nat}, i < T.n → T.m - 1 ≤ Rake.Direct.h T i ∧ Rake.Direct.h T i ≤ T.m
+'Rake.Direct.Setup.hbnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Direct.Setup.room : ∀ {T : Rake.Tree} {p : Nat},
+  Rake.Direct.Setup T p →
+    ∀ {i : Nat},
+      i < T.n →
+        Rake.Direct.sig T i + Rake.Direct.B T p ≤ 2 * p - (Rake.Direct.h T i + 1) ∧
+          Rake.Direct.L T p i ≤ Rake.Direct.g T i ∧ Rake.Direct.R T i + Rake.Direct.sig T i ≤ T.b
+'Rake.Direct.Setup.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Direct.Setup.below : ∀ {T : Rake.Tree} {i : Nat}, i < T.n → Rake.Direct.g T i + T.b < T.spine
+'Rake.Direct.Setup.below' depends on axioms: [propext, Quot.sound]
+@Rake.Direct.Setup.inside : ∀ {T : Rake.Tree} {p : Nat},
+  Rake.Direct.Setup T p → ∀ (i : Nat), i < T.n → Rake.Direct.start T p i + Rake.Direct.wid T p i ≤ T.spine
+'Rake.Direct.Setup.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Direct.Setup.sep : ∀ {T : Rake.Tree} {p : Nat},
+  Rake.Direct.Setup T p →
+    ∀ (i : Nat), i + 1 < T.n → Rake.Direct.start T p i + Rake.Direct.wid T p i ≤ Rake.Direct.start T p (i + 1)
+'Rake.Direct.Setup.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Direct.Setup.layout : {T : Rake.Tree} → {p : Nat} → Rake.Direct.Setup T p → Rake.Slide.Layout
+'Rake.Direct.Setup.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Direct.Setup.count : ∀ {T : Rake.Tree} {p : Nat},
+  Rake.Direct.Setup T p →
+    T.spine + Rake.Slide.acc (Rake.Direct.gain T) T.n ≤ Rake.Slide.acc (Rake.Direct.wid T p) T.n + p * p
+'Rake.Direct.Setup.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Direct.Setup.fill : ∀ {T : Rake.Tree} {p : Nat} (d : Rake.Direct.Setup T p), d.layout.Fill p (Rake.Direct.B T p)
+'Rake.Direct.Setup.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Direct.Setup.place : ∀ {T : Rake.Tree} {p : Nat},
+  Rake.Direct.Setup T p →
+    ∀ (i : Fin T.n) {s : Nat},
+      s ≤ Rake.Direct.B T p →
+        ∃ z,
+          T.vertex z ∧
+            ∀ (q : Rake.Point),
+              Rake.Direct.start T p ↑i + s ≤ q.fst ∧
+                    q.fst < Rake.Direct.start T p ↑i + s + Rake.Direct.wid T p ↑i ∧ q.snd = 0 ∨
+                  q.fst = T.gate i ∧ q.snd ≤ T.height i →
+                Rake.dist z q ≤ p + Rake.Direct.zig T.n ↑i
+'Rake.Direct.Setup.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Direct.Setup.cover : ∀ {T : Rake.Tree} {p : Nat}, Rake.Direct.Setup T p → Rake.Covers T (p + T.n)
+'Rake.Direct.Setup.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.DirectTwo.Data : Rake.Tree → Nat → Prop
+'Rake.DirectTwo.Data' does not depend on any axioms
+Rake.DirectTwo.width : (T : Rake.Tree) → Nat → Fin T.n → Nat
+'Rake.DirectTwo.width' does not depend on any axioms
+Rake.DirectTwo.supply : Rake.Tree → Nat → Nat → Nat
+'Rake.DirectTwo.supply' does not depend on any axioms
+Rake.DirectTwo.gate : Rake.Tree → Nat → Nat
+'Rake.DirectTwo.gate' does not depend on any axioms
+Rake.DirectTwo.gate_step : ∀ (T : Rake.Tree) (i : Nat),
+  Rake.DirectTwo.gate T (i + 1) = Rake.DirectTwo.gate T i + T.c + 1
+'Rake.DirectTwo.gate_step' depends on axioms: [propext]
+@Rake.DirectTwo.payment : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.DirectTwo.Data T k →
+    ∀ (j : Fin T.n),
+      2 * Rake.Radius.K k T.n ≤ Rake.DirectTwo.width T k j ∧
+        Rake.DirectTwo.width T k j + T.height j = 2 * (k + Rake.Radius.K k T.n)
+'Rake.DirectTwo.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.pos : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.DirectTwo.Data T k → ∀ (j : Fin T.n), 0 < Rake.DirectTwo.width T k j
+'Rake.DirectTwo.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.close : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.DirectTwo.Data T k → ∀ (j t : Fin T.n), Rake.DirectTwo.width T k j ≤ Rake.DirectTwo.width T k t + 1
+'Rake.DirectTwo.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.supply_zero : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.DirectTwo.Data T k → T.spine ≤ Rake.Radius.K k T.n * Rake.Radius.K k T.n + Rake.DirectTwo.supply T k 0
+'Rake.DirectTwo.supply_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.supply_step : ∀ {T : Rake.Tree} {k : Nat} (j : Fin T.n),
+  Rake.DirectTwo.supply T k ↑j = Rake.DirectTwo.width T k j + Rake.DirectTwo.supply T k (↑j + 1)
+'Rake.DirectTwo.supply_step' depends on axioms: [propext]
+Rake.DirectTwo.supply_end : ∀ (T : Rake.Tree) (k : Nat), Rake.DirectTwo.supply T k T.n = 0
+'Rake.DirectTwo.supply_end' depends on axioms: [propext, Quot.sound]
+Rake.DirectTwo.bound_sum : ∀ (l : List Nat) (c : Nat), (∀ (a : Nat), a ∈ l → a ≤ c) → l.sum ≤ l.length * c
+'Rake.DirectTwo.bound_sum' depends on axioms: [propext, Quot.sound]
+@Rake.DirectTwo.supply_bound : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.DirectTwo.Data T k →
+    ∀ (j : Fin T.n), Rake.DirectTwo.width T k j ≤ T.c → Rake.DirectTwo.supply T k (↑j + 1) ≤ (T.n - 1 - ↑j) * (T.c + 1)
+'Rake.DirectTwo.supply_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.spine_eq : ∀ {T : Rake.Tree} (j : Fin T.n),
+  T.spine = Rake.DirectTwo.gate T ↑j + (T.n - 1 - ↑j) * (T.c + 1) + T.b + 1
+'Rake.DirectTwo.spine_eq' depends on axioms: [propext, Quot.sound]
+@Rake.DirectTwo.gate_end : ∀ {T : Rake.Tree}, T.legal → T.spine ≤ Rake.DirectTwo.gate T T.n
+'Rake.DirectTwo.gate_end' depends on axioms: [propext, Quot.sound]
+Rake.DirectTwo.State : Rake.Tree → Nat → Nat → Nat → Nat → Prop
+'Rake.DirectTwo.State' does not depend on any axioms
+@Rake.DirectTwo.can_start : ∀ {T : Rake.Tree} {k z : Nat},
+  Rake.DirectTwo.Data T k →
+    ∀ (j : Fin T.n),
+      Rake.DirectTwo.State T k (↑j) z 0 →
+        Rake.DirectTwo.gate T ↑j < Min.min z (Rake.DirectTwo.gate T ↑j) + Rake.DirectTwo.width T k j
+'Rake.DirectTwo.can_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.state_next : ∀ {T : Rake.Tree} {k z f : Nat},
+  Rake.DirectTwo.Data T k →
+    ∀ (j : Fin T.n),
+      Rake.DirectTwo.State T k (↑j) z f →
+        Rake.DirectTwo.gate T ↑j < Min.min z (Rake.DirectTwo.gate T ↑j) + Rake.DirectTwo.width T k j →
+          Rake.DirectTwo.State T k (↑j + 1) (Min.min z (Rake.DirectTwo.gate T ↑j) + Rake.DirectTwo.width T k j) f
+'Rake.DirectTwo.state_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.DirectTwo.sq : ∀ (f : Nat), (f + 1) * (f + 1) = f * f + Rake.Radius.cap f
+'Rake.DirectTwo.sq' depends on axioms: [propext, Quot.sound]
+@Rake.DirectTwo.state_free : ∀ {T : Rake.Tree} {k z f : Nat},
+  Rake.DirectTwo.Data T k →
+    ∀ (j : Fin T.n),
+      Rake.DirectTwo.State T k (↑j) z (f + 1) →
+        f + 1 ≤ Rake.Radius.K k T.n →
+          ¬Rake.DirectTwo.gate T ↑j < Min.min z (Rake.DirectTwo.gate T ↑j) + Rake.DirectTwo.width T k j →
+            Rake.DirectTwo.State T k (↑j) (z + Rake.Radius.cap f) f
+'Rake.DirectTwo.state_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.state_end : ∀ {T : Rake.Tree} {k z f : Nat},
+  T.legal → Rake.DirectTwo.State T k T.n z f → T.spine ≤ z + f * f
+'Rake.DirectTwo.state_end' depends on axioms: [propext, Quot.sound]
+@Rake.DirectTwo.root : ∀ {T : Rake.Tree} {z g h w R : Nat},
+  T.vertex (g, h) →
+    z ≤ g →
+      g < z + w →
+        h + w ≤ 2 * R + 1 →
+          ∃ p,
+            T.vertex p ∧
+              (∀ (x : Nat), z ≤ x → x < z + w → x < T.spine → Rake.dist p (x, 0) ≤ R) ∧
+                ∀ (y : Nat), y ≤ h → Rake.dist p (g, y) ≤ R
+'Rake.DirectTwo.root' depends on axioms: [propext, Quot.sound]
+@Rake.DirectTwo.two : ∀ {T : Rake.Tree} {k z : Nat},
+  Rake.DirectTwo.Data T k →
+    ∀ (j : Fin T.n),
+      z ≤ Rake.DirectTwo.gate T ↑j →
+        Rake.DirectTwo.gate T ↑j < z + Rake.DirectTwo.width T k j →
+          ∃ p q,
+            T.vertex p ∧
+              T.vertex q ∧
+                (∀ (x : Nat),
+                    z ≤ x →
+                      x < z + Rake.DirectTwo.width T k j → x < T.spine → Rake.dist q (x, 0) ≤ Rake.Radius.hi k ↑j) ∧
+                  ∀ (y : Nat),
+                    y ≤ T.height j →
+                      Rake.dist p (T.gate j, y) ≤ Rake.Radius.lo (Rake.Radius.K k T.n) ↑j ∨
+                        Rake.dist q (T.gate j, y) ≤ Rake.Radius.hi k ↑j
+'Rake.DirectTwo.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.DirectTwo.available : Rake.Tree → Nat → Nat → Nat → Nat → Prop
+'Rake.DirectTwo.available' does not depend on any axioms
+Rake.DirectTwo.hit : Rake.Tree → Nat → Nat → Nat → (Nat → Rake.Point) → Rake.Point → Prop
+'Rake.DirectTwo.hit' does not depend on any axioms
+Rake.DirectTwo.Run : Rake.Tree → Nat → Nat → Nat → Nat → Prop
+'Rake.DirectTwo.Run' does not depend on any axioms
+@Rake.DirectTwo.free : ∀ {T : Rake.Tree} {k i z f : Nat},
+  f + 1 ≤ Rake.Radius.K k T.n → Rake.DirectTwo.Run T k i (z + Rake.Radius.cap f) f → Rake.DirectTwo.Run T k i z (f + 1)
+'Rake.DirectTwo.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.pair : ∀ {T : Rake.Tree} {k z f : Nat},
+  Rake.DirectTwo.Data T k →
+    ∀ (j : Fin T.n),
+      f ≤ Rake.Radius.K k T.n →
+        Rake.DirectTwo.gate T ↑j < Min.min z (Rake.DirectTwo.gate T ↑j) + Rake.DirectTwo.width T k j →
+          Rake.DirectTwo.Run T k (↑j + 1) (Min.min z (Rake.DirectTwo.gate T ↑j) + Rake.DirectTwo.width T k j) f →
+            Rake.DirectTwo.Run T k (↑j) z f
+'Rake.DirectTwo.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.finish : ∀ {T : Rake.Tree} {k z f : Nat},
+  T.legal → f ≤ Rake.Radius.K k T.n → T.spine ≤ z + f * f → Rake.DirectTwo.Run T k T.n z f
+'Rake.DirectTwo.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.DirectTwo.greedy : ∀ {T : Rake.Tree} {k i z f : Nat},
+  Rake.DirectTwo.Data T k →
+    i ≤ T.n → f ≤ Rake.Radius.K k T.n → Rake.DirectTwo.State T k i z f → Rake.DirectTwo.Run T k i z f
+'Rake.DirectTwo.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.DirectTwo.cover : ∀ (T : Rake.Tree) (k : Nat),
+  T.legal → T.order ≤ k * k → 2 * T.n ≤ k → 2 * (k - T.n) ≤ T.m → T.m ≤ 2 * k → Rake.Covers T k
+'Rake.DirectTwo.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Embed.Segment : Rake.Tree → Nat → Type
+'Rake.Pair.Embed.Segment' does not depend on any axioms
+@Rake.Pair.Embed.Segment.Has : {T : Rake.Tree} → {a : Nat} → Rake.Pair.Embed.Segment T a → Rake.Point → Prop
+'Rake.Pair.Embed.Segment.Has' does not depend on any axioms
+@Rake.Pair.Embed.Segment.rev : {T : Rake.Tree} → {a : Nat} → Rake.Pair.Embed.Segment T a → Rake.Pair.Embed.Segment T a
+'Rake.Pair.Embed.Segment.rev' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.Segment.join : {T : Rake.Tree} →
+  {a b : Nat} →
+    (A : Rake.Pair.Embed.Segment T a) →
+      (B : Rake.Pair.Embed.Segment T b) → A.f a = B.f 0 → Rake.Pair.Embed.Segment T (a + b)
+'Rake.Pair.Embed.Segment.join' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.Segment.join_left : ∀ {T : Rake.Tree} {a b : Nat} {A : Rake.Pair.Embed.Segment T a}
+  {B : Rake.Pair.Embed.Segment T b} (h : A.f a = B.f 0) (i : Nat), i ≤ a → (A.join B h).f i = A.f i
+'Rake.Pair.Embed.Segment.join_left' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.Segment.join_right : ∀ {T : Rake.Tree} {a b : Nat} {A : Rake.Pair.Embed.Segment T a}
+  {B : Rake.Pair.Embed.Segment T b} (h : A.f a = B.f 0) (i : Nat), (A.join B h).f (a + i) = B.f i
+'Rake.Pair.Embed.Segment.join_right' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.Segment.has_left : ∀ {T : Rake.Tree} {a b : Nat} {A : Rake.Pair.Embed.Segment T a}
+  {B : Rake.Pair.Embed.Segment T b} (h : A.f a = B.f 0) {p : Rake.Point}, A.Has p → (A.join B h).Has p
+'Rake.Pair.Embed.Segment.has_left' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.Segment.has_right : ∀ {T : Rake.Tree} {a b : Nat} {A : Rake.Pair.Embed.Segment T a}
+  {B : Rake.Pair.Embed.Segment T b} (h : A.f a = B.f 0) {p : Rake.Point}, B.Has p → (A.join B h).Has p
+'Rake.Pair.Embed.Segment.has_right' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.Segment.has_rev : ∀ {T : Rake.Tree} {a : Nat} {A : Rake.Pair.Embed.Segment T a} {p : Rake.Point},
+  A.Has p → A.rev.Has p
+'Rake.Pair.Embed.Segment.has_rev' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.Image : {T : Rake.Tree} →
+  {a b d e g : Nat} →
+    Rake.Pair.Embed.Segment T a →
+      Rake.Pair.Embed.Segment T b →
+        Rake.Pair.Embed.Segment T g → Rake.Pair.Embed.Segment T d → Rake.Pair.Embed.Segment T e → Rake.Point → Prop
+'Rake.Pair.Embed.Image' does not depend on any axioms
+@Rake.Pair.Embed.Realizes : {T : Rake.Tree} →
+  {a d g : Nat} → Rake.Pair.Embed.Segment T (a + g + d) → Nat → Nat → Rake.Point → Prop
+'Rake.Pair.Embed.Realizes' does not depend on any axioms
+@Rake.Pair.Embed.via_arm : ∀ {T : Rake.Tree} {a b d e g n s : Nat} (F : Rake.Pair.Embed.Segment T (a + g + d))
+  (H : Rake.Pair.Embed.Segment T n),
+  s ≤ a + g + d →
+    F.f s = H.f 0 →
+      (∀ (y : Nat), y ≤ n → Rake.Pair.Vertex a b g d e s y) →
+        ∀ {p : Rake.Point}, H.Has p → Rake.Pair.Embed.Realizes F b e p
+'Rake.Pair.Embed.via_arm' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.layout : ∀ {T : Rake.Tree} {a b d e g : Nat} (A : Rake.Pair.Embed.Segment T a)
+  (B : Rake.Pair.Embed.Segment T b) (G : Rake.Pair.Embed.Segment T g) (D : Rake.Pair.Embed.Segment T d)
+  (E : Rake.Pair.Embed.Segment T e),
+  A.f 0 = G.f 0 →
+    B.f 0 = G.f 0 →
+      D.f 0 = G.f g →
+        E.f 0 = G.f g → ∃ F, ∀ (p : Rake.Point), Rake.Pair.Embed.Image A B G D E p → Rake.Pair.Embed.Realizes F b e p
+'Rake.Pair.Embed.layout' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.sort_layout : ∀ {T : Rake.Tree} {a b d e g : Nat} (A : Rake.Pair.Embed.Segment T a)
+  (B : Rake.Pair.Embed.Segment T b) (G : Rake.Pair.Embed.Segment T g) (D : Rake.Pair.Embed.Segment T d)
+  (E : Rake.Pair.Embed.Segment T e),
+  A.f 0 = G.f 0 →
+    B.f 0 = G.f 0 →
+      D.f 0 = G.f g →
+        E.f 0 = G.f g →
+          ∃ F,
+            ∀ (p : Rake.Point),
+              Rake.Pair.Embed.Image A B G D E p → Rake.Pair.Embed.Realizes F (Min.min a b) (Min.min d e) p
+'Rake.Pair.Embed.sort_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Embed.Two : Rake.Tree → Nat → Nat → (Rake.Point → Prop) → Prop
+'Rake.Pair.Embed.Two' does not depend on any axioms
+@Rake.Pair.Embed.two_segments : ∀ {T : Rake.Tree} {a b d e g r R : Nat} (A : Rake.Pair.Embed.Segment T a)
+  (B : Rake.Pair.Embed.Segment T b) (G : Rake.Pair.Embed.Segment T g) (D : Rake.Pair.Embed.Segment T d)
+  (E : Rake.Pair.Embed.Segment T e),
+  A.f 0 = G.f 0 →
+    B.f 0 = G.f 0 →
+      D.f 0 = G.f g →
+        E.f 0 = G.f g →
+          Rake.Pair.Covered (Max.max a b) (Min.min a b) g (Max.max d e) (Min.min d e) r R →
+            Rake.Pair.Embed.Two T r R (Rake.Pair.Embed.Image A B G D E)
+'Rake.Pair.Embed.two_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Embed.tooth : (T : Rake.Tree) → (i : Fin T.n) → Rake.Pair.Embed.Segment T (T.height i)
+'Rake.Pair.Embed.tooth' depends on axioms: [propext, Quot.sound]
+Rake.Pair.Embed.leftTail : (T : Rake.Tree) → (i : Fin T.n) → (l : Nat) → l ≤ T.gate i → Rake.Pair.Embed.Segment T l
+'Rake.Pair.Embed.leftTail' depends on axioms: [propext, Quot.sound]
+Rake.Pair.Embed.rightTail : (T : Rake.Tree) →
+  (i : Fin T.n) → (w : Nat) → T.gate i + w < T.spine → Rake.Pair.Embed.Segment T w
+'Rake.Pair.Embed.rightTail' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.adjacent : ∀ {T : Rake.Tree} {i j : Fin T.n}, ↑j = ↑i + 1 → T.gate i + (T.c + 1) = T.gate j
+'Rake.Pair.Embed.adjacent' depends on axioms: [propext]
+Rake.Pair.Embed.Region : (T : Rake.Tree) → Fin T.n → Fin T.n → Nat → Nat → Rake.Point → Prop
+'Rake.Pair.Embed.Region' does not depend on any axioms
+@Rake.Pair.Embed.two_gates : ∀ {l w r R : Nat} (T : Rake.Tree) (i j : Fin T.n),
+  ↑j = ↑i + 1 →
+    l ≤ T.gate i →
+      T.gate j + w < T.spine →
+        Rake.Pair.Block (T.height i) l T.c (T.height j) w r R →
+          Rake.Pair.Embed.Two T r R (Rake.Pair.Embed.Region T i j l w)
+'Rake.Pair.Embed.two_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Embed.Slice : Rake.Tree → Nat → Nat → Rake.Point → Prop
+'Rake.Pair.Embed.Slice' does not depend on any axioms
+@Rake.Pair.Embed.gate_separation : ∀ {T : Rake.Tree} {i j : Fin T.n}, ↑i < ↑j → T.gate i + (T.c + 1) ≤ T.gate j
+'Rake.Pair.Embed.gate_separation' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.interval_gates : ∀ {T : Rake.Tree} {l w : Nat} {i j k : Fin T.n},
+  l ≤ T.c → w ≤ T.c → T.gate i - l ≤ T.gate k → T.gate k ≤ T.gate j + w → ↑i ≤ ↑k ∧ ↑k ≤ ↑j
+'Rake.Pair.Embed.interval_gates' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Embed.two_interval : ∀ {l w r R : Nat} (T : Rake.Tree) (i j : Fin T.n),
+  ↑j = ↑i + 1 →
+    l ≤ T.gate i →
+      T.gate j + w < T.spine →
+        l ≤ T.c →
+          w ≤ T.c →
+            Rake.Pair.Block (T.height i) l T.c (T.height j) w r R →
+              Rake.Pair.Embed.Two T r R (Rake.Pair.Embed.Slice T (T.gate i - l) (T.gate j + w))
+'Rake.Pair.Embed.two_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Embed.One : Rake.Tree → Nat → (Rake.Point → Prop) → Prop
+'Rake.Pair.Embed.One' does not depend on any axioms
+@Rake.Pair.Embed.one_gate : ∀ {l w R : Nat} (T : Rake.Tree) (i : Fin T.n),
+  l ≤ T.gate i →
+    T.gate i + w < T.spine →
+      Rake.Pair.Gate (T.height i) l w R → Rake.Pair.Embed.One T R (Rake.Pair.Embed.Region T i i l w)
+'Rake.Pair.Embed.one_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.Embed.one_interval : ∀ {l w R : Nat} (T : Rake.Tree) (i : Fin T.n),
+  l ≤ T.gate i →
+    T.gate i + w < T.spine →
+      l ≤ T.c →
+        w ≤ T.c →
+          Rake.Pair.Gate (T.height i) l w R →
+            Rake.Pair.Embed.One T R (Rake.Pair.Embed.Slice T (T.gate i - l) (T.gate i + w))
+'Rake.Pair.Embed.one_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.EndCut.After8 : Prop
+'Rake.EndCut.After8' depends on axioms: [propext, Quot.sound]
+Rake.EndCut.atX : Rake.Tree → Nat → Rake.Point
+'Rake.EndCut.atX' does not depend on any axioms
+@Rake.EndCut.atX_ok : ∀ {T : Rake.Tree}, Rake.Join.Loose T → ∀ (x : Nat), T.vertex (Rake.EndCut.atX T x)
+'Rake.EndCut.atX_ok' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.atX_hit : ∀ {T : Rake.Tree} {x r : Nat} {p : Rake.Point},
+  T.vertex p → x + p.snd ≤ p.fst + r → p.fst + p.snd ≤ x + r → Rake.dist (Rake.EndCut.atX T x) p ≤ r
+'Rake.EndCut.atX_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.in_block : ∀ {T : Rake.Tree} {s w : Nat} {p : Rake.Point},
+  Rake.Join.Block T s w p → 1 ≤ s → w ≤ T.c → p.snd = 0 ∨ ∃ i, ↑i < s ∧ p.fst = T.gate i ∧ p.snd ≤ T.height i
+'Rake.EndCut.in_block' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.one : ∀ {T : Rake.Tree} {k s w : Nat},
+  Rake.Join.Loose T →
+    1 ≤ s →
+      w ≤ T.c →
+        ∀ {u : Nat},
+          (∀ (i : Fin T.n), ↑i < s → T.height i ≤ u) →
+            Max.max T.a u + (s - 1) * (T.c + 1) + Max.max w u ≤ 2 * (k - 1) → 1 ≤ k → Rake.Join.Front T s w k 1
+'Rake.EndCut.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.first_debit : ∀ {T : Rake.Tree} (hn : 1 ≤ T.n) (w : Nat),
+  Rake.Join.debit T 1 w = T.a + T.m + (T.eps ⟨0, hn⟩).toNat + w
+'Rake.EndCut.first_debit' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.first_front : ∀ {T : Rake.Tree} {k w : Nat},
+  Rake.Join.Loose T → w ≤ T.c → 2 ≤ k → Rake.Join.debit T 1 w ≤ 2 * k - 1 → Rake.Join.Front T 1 w k 1
+'Rake.EndCut.first_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.first : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Join.Loose T →
+    2 ≤ k →
+      T.order ≤ k * k →
+        Rake.Join.debit T 1 0 ≤ 2 * k - 1 →
+          2 * k - 1 ≤ Rake.Join.debit T 1 T.c ∨ T.n = 1 → (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Covers T k
+'Rake.EndCut.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.EndCut.height_le : ∀ (T : Rake.Tree) (i : Fin T.n), 3 ≤ T.m → T.height i ≤ T.m
+'Rake.EndCut.height_le' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.threshold : ∀ {a q b : Nat}, a + q < b → 1 ≤ q → ∃ t, 1 ≤ t ∧ a + t * q < b ∧ b ≤ a + (t + 1) * q
+'Rake.EndCut.threshold' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.span_bound : ∀ {k w a c m t : Nat},
+  3 ≤ m →
+    1 ≤ t →
+      m + c ≤ k - 2 →
+        a ≤ c →
+          a + t * (m + c) < 2 * k - 1 →
+            w ≤ c →
+              w = 0 ∨ a + (t + 1) * m + t * c + w ≤ 2 * k - 1 → Max.max a m + t * (c + 1) + Max.max w m ≤ 2 * (k - 1)
+'Rake.EndCut.span_bound' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.regular : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Join.Loose T →
+    3 ≤ T.m →
+      T.m + T.c ≤ k - 2 →
+        T.a + (T.m + T.c) < 2 * k - 1 → T.order ≤ k * k → (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Covers T k
+'Rake.EndCut.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.bit_take : ∀ {T : Rake.Tree} {s : Nat} {i : Fin T.n},
+  ↑i < s → (T.eps i).toNat ≤ (List.take s (Rake.Join.bits T)).sum
+'Rake.EndCut.bit_take' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.four_front : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Join.Loose T →
+    3 ≤ T.m →
+      1 ≤ T.c → T.m + T.c = k - 1 → T.a = 0 → (List.take 2 (Rake.Join.bits T)).sum = 0 → Rake.Join.Front T 4 T.c k 2
+'Rake.EndCut.four_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.critical_gap : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Join.Loose T →
+    3 ≤ T.m → 1 ≤ T.c → T.m + T.c = k - 1 → T.order ≤ k * k → (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Covers T k
+'Rake.EndCut.critical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.bit_pair : ∀ {T : Rake.Tree} {i j : Fin T.n},
+  ↑i < ↑j → (T.eps i).toNat + (T.eps j).toNat ≤ (Rake.Join.bits T).sum
+'Rake.EndCut.bit_pair' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.three_short : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Join.Loose T →
+    3 ≤ T.m →
+      T.c = 0 →
+        T.m = k - 1 →
+          T.order ≤ k * k →
+            (∀ (i : Fin T.n), ↑i < 3 → (T.eps i).toNat = 0) → (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Covers T k
+'Rake.EndCut.three_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.no_gap_legal : ∀ {T : Rake.Tree}, Rake.Join.Loose T → T.c = 0 → T.legal
+'Rake.EndCut.no_gap_legal' depends on axioms: [propext, Quot.sound]
+@Rake.EndCut.five : ∀ {T : Rake.Tree},
+  Rake.Join.Loose T → T.m = 3 → T.c = 0 → T.n = 5 → (∀ (i : Fin T.n), ↑i ≠ 2 → (T.eps i).toNat = 0) → Rake.Covers T 4
+'Rake.EndCut.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.critical_zero : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Join.Loose T →
+    3 ≤ T.m → T.c = 0 → T.m = k - 1 → T.order ≤ k * k → (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Covers T k
+'Rake.EndCut.critical_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.EndCut.left : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.EndCut.After8 →
+    ∀ (ht : Rake.Join.Loose T),
+      3 ≤ T.m →
+        T.m ≤ 2 * k →
+          T.order ≤ k * k →
+            T.a + T.m + (T.eps ⟨0, ⋯⟩).toNat ≤ 2 * k - 1 → (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Covers T k
+'Rake.EndCut.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Forest.Seg : Type
+'Rake.Forest.Seg' does not depend on any axioms
+Rake.Forest.total : List Rake.Forest.Seg → Nat
+'Rake.Forest.total' does not depend on any axioms
+Rake.Forest.Has : List Rake.Forest.Seg → Nat → Prop
+'Rake.Forest.Has' does not depend on any axioms
+Rake.Forest.Covered : List Rake.Forest.Seg → Nat → Prop
+'Rake.Forest.Covered' does not depend on any axioms
+Rake.Forest.tiny : ∀ (l : List Rake.Forest.Seg) (p : Nat),
+  l.length ≤ p → (∀ (a : Rake.Forest.Seg), a ∈ l → a.snd ≤ 2 * (p - l.length) + 1) → Rake.Forest.Covered l p
+'Rake.Forest.tiny' depends on axioms: [propext, Quot.sound]
+@Rake.Forest.add_one : ∀ {l u : List Rake.Forest.Seg} {p : Nat} (z0 : Nat),
+  Rake.Forest.Covered u p →
+    (∀ (x : Nat), Rake.Forest.Has l x → Rake.gap z0 x ≤ p ∨ Rake.Forest.Has u x) → Rake.Forest.Covered l (p + 1)
+'Rake.Forest.add_one' depends on axioms: [propext, Quot.sound]
+@Rake.Forest.empty_cost : ∀ {l : List Rake.Forest.Seg} {p : Nat}, Rake.Forest.total l = 0 → Rake.Forest.Covered l p
+'Rake.Forest.empty_cost' depends on axioms: [propext, Quot.sound]
+Rake.Forest.forest : ∀ (p : Nat) (l : List Rake.Forest.Seg),
+  Rake.Forest.total l + (l.length - 1) * (l.length - 1) ≤ p * p → Rake.Forest.Covered l p
+'Rake.Forest.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Join.Loose : Rake.Tree → Prop
+'Rake.Join.Loose' does not depend on any axioms
+@Rake.Join.loose : ∀ {T : Rake.Tree}, T.legal → Rake.Join.Loose T
+'Rake.Join.loose' does not depend on any axioms
+Rake.Join.bits : Rake.Tree → List Nat
+'Rake.Join.bits' does not depend on any axioms
+Rake.Join.flip : Rake.Tree → Rake.Tree
+'Rake.Join.flip' does not depend on any axioms
+Rake.Join.mirror : Rake.Tree → Rake.Point → Rake.Point
+'Rake.Join.mirror' does not depend on any axioms
+Rake.Join.flip_spine : ∀ (T : Rake.Tree), (Rake.Join.flip T).spine = T.spine
+'Rake.Join.flip_spine' depends on axioms: [propext, Quot.sound]
+Rake.Join.flip_bits : ∀ (T : Rake.Tree), Rake.Join.bits (Rake.Join.flip T) = (Rake.Join.bits T).reverse
+'Rake.Join.flip_bits' depends on axioms: [propext, Quot.sound]
+Rake.Join.flip_order : ∀ (T : Rake.Tree), (Rake.Join.flip T).order = T.order
+'Rake.Join.flip_order' depends on axioms: [propext, Quot.sound]
+Rake.Join.flip_gate : ∀ (T : Rake.Tree) (i : Fin T.n), (Rake.Join.flip T).gate i.rev + T.gate i + 1 = T.spine
+'Rake.Join.flip_gate' depends on axioms: [propext, Quot.sound]
+@Rake.Join.flip_vertex : ∀ {T : Rake.Tree} {p : Rake.Point},
+  T.vertex p → (Rake.Join.flip T).vertex (Rake.Join.mirror T p)
+'Rake.Join.flip_vertex' depends on axioms: [propext, Quot.sound]
+@Rake.Join.unflip_vertex : ∀ {T : Rake.Tree} {p : Rake.Point},
+  (Rake.Join.flip T).vertex p → T.vertex (Rake.Join.mirror T p)
+'Rake.Join.unflip_vertex' depends on axioms: [propext, Quot.sound]
+@Rake.Join.flip_cover : ∀ {T : Rake.Tree} {S : Nat → Prop},
+  Rake.PartialCovers (Rake.Join.flip T) S → Rake.PartialCovers T S
+'Rake.Join.flip_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.loose_P : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Trim.P k → Rake.Join.Loose T → T.order ≤ k * k → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 0 k
+'Rake.Join.loose_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Join.off : Rake.Tree → Nat → Nat → Nat
+'Rake.Join.off' does not depend on any axioms
+Rake.Join.debit : Rake.Tree → Nat → Nat → Nat
+'Rake.Join.debit' does not depend on any axioms
+Rake.Join.back : Rake.Tree → Nat → Nat → Rake.Tree
+'Rake.Join.back' depends on axioms: [propext, Quot.sound]
+Rake.Join.shift : Nat → Rake.Point → Rake.Point
+'Rake.Join.shift' does not depend on any axioms
+Rake.Join.back_bits : ∀ (T : Rake.Tree) (s w : Nat),
+  Rake.Join.bits (Rake.Join.back T s w) = List.drop s (Rake.Join.bits T)
+'Rake.Join.back_bits' depends on axioms: [propext, Quot.sound]
+@Rake.Join.back_loose : ∀ {T : Rake.Tree} {s : Nat},
+  Rake.Join.Loose T → s < T.n → ∀ (w : Nat), Rake.Join.Loose (Rake.Join.back T s w)
+'Rake.Join.back_loose' depends on axioms: [propext, Quot.sound]
+@Rake.Join.gap_split : ∀ {T : Rake.Tree} {s : Nat},
+  1 ≤ s → s < T.n → (T.n - 1) * T.c = (s - 1) * T.c + T.c + (T.n - s - 1) * T.c
+'Rake.Join.gap_split' depends on axioms: [propext, Quot.sound]
+@Rake.Join.back_order : ∀ {T : Rake.Tree} {s w : Nat},
+  1 ≤ s → s < T.n → w ≤ T.c → Rake.Join.debit T s w + (Rake.Join.back T s w).order = T.order
+'Rake.Join.back_order' depends on axioms: [propext, Quot.sound]
+@Rake.Join.back_spine : ∀ {T : Rake.Tree} {s w : Nat},
+  1 ≤ s → s < T.n → w ≤ T.c → Rake.Join.off T s w + (Rake.Join.back T s w).spine = T.spine
+'Rake.Join.back_spine' depends on axioms: [propext, Quot.sound]
+@Rake.Join.back_gate : ∀ {T : Rake.Tree} {s w : Nat},
+  1 ≤ s → w ≤ T.c → ∀ (i : Fin (T.n - s)), Rake.Join.off T s w + (Rake.Join.back T s w).gate i = T.gate ⟨s + ↑i, ⋯⟩
+'Rake.Join.back_gate' depends on axioms: [propext, Quot.sound]
+@Rake.Join.back_image : ∀ {T : Rake.Tree} {s w : Nat},
+  1 ≤ s →
+    s < T.n →
+      w ≤ T.c → ∀ {p : Rake.Point}, (Rake.Join.back T s w).vertex p → T.vertex (Rake.Join.shift (Rake.Join.off T s w) p)
+'Rake.Join.back_image' depends on axioms: [propext, Quot.sound]
+@Rake.Join.back_preimage : ∀ {T : Rake.Tree} {s w : Nat},
+  1 ≤ s →
+    s < T.n →
+      w ≤ T.c →
+        ∀ {p : Rake.Point},
+          T.vertex p →
+            Rake.Join.off T s w ≤ p.fst →
+              ∃ q, (Rake.Join.back T s w).vertex q ∧ Rake.Join.shift (Rake.Join.off T s w) q = p
+'Rake.Join.back_preimage' depends on axioms: [propext, Quot.sound]
+Rake.Join.shift_dist : ∀ (d : Nat) (p q : Rake.Point),
+  Rake.dist (Rake.Join.shift d p) (Rake.Join.shift d q) = Rake.dist p q
+'Rake.Join.shift_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Join.Band : Rake.Tree → Nat → Nat → (Rake.Point → Prop) → Prop
+'Rake.Join.Band' does not depend on any axioms
+Rake.Join.Block : Rake.Tree → Nat → Nat → Rake.Point → Prop
+'Rake.Join.Block' does not depend on any axioms
+Rake.Join.Front : Rake.Tree → Nat → Nat → Nat → Nat → Prop
+'Rake.Join.Front' does not depend on any axioms
+Rake.Join.Rear : Rake.Tree → Nat → Nat → Nat → Nat → Prop
+'Rake.Join.Rear' does not depend on any axioms
+@Rake.Join.merge : ∀ {T : Rake.Tree} {s w k t z : Nat},
+  t ≤ k →
+    z ≤ k - t →
+      Rake.Join.Front T s w k t →
+        Rake.Join.Rear T s w z (k - t) → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval z k
+'Rake.Join.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.rear_back : ∀ {T : Rake.Tree} {s w k z : Nat},
+  1 ≤ s →
+    s < T.n →
+      w ≤ T.c →
+        (Rake.PartialCovers (Rake.Join.back T s w) fun r => r ∈ Rake.Radius.interval z k) → Rake.Join.Rear T s w z k
+'Rake.Join.rear_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.end_spine : ∀ {T : Rake.Tree}, Rake.Join.Loose T → ∀ (w : Nat), Rake.Join.off T T.n w + T.b = T.spine + w
+'Rake.Join.end_spine' depends on axioms: [propext, Quot.sound]
+Rake.Join.end_order : ∀ (T : Rake.Tree) (w : Nat), Rake.Join.debit T T.n w + T.b = T.order + w
+'Rake.Join.end_order' depends on axioms: [propext, Quot.sound]
+@Rake.Join.past : ∀ {T : Rake.Tree} {s w : Nat},
+  Rake.Join.Loose T → T.n < s ∨ T.n = s ∧ T.b ≤ w → T.spine ≤ Rake.Join.off T s w
+'Rake.Join.past' depends on axioms: [propext, Quot.sound]
+@Rake.Join.done : ∀ {T : Rake.Tree} {s w k t z : Nat},
+  Rake.Join.Loose T →
+    t ≤ k →
+      z ≤ k - t →
+        Rake.Join.Front T s w k t →
+          T.spine ≤ Rake.Join.off T s w → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval z k
+'Rake.Join.done' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.tail_flat : ∀ {T : Rake.Tree} {w : Nat} {p : Rake.Point},
+  T.vertex p → Rake.Join.off T T.n w ≤ p.fst → p.snd = 0
+'Rake.Join.tail_flat' depends on axioms: [propext, Quot.sound]
+@Rake.Join.tail_path : ∀ {T : Rake.Tree} {w k z : Nat},
+  Rake.Join.Loose T → w < T.b → T.b - w + z * z ≤ k * k → Rake.Join.Rear T T.n w z k
+'Rake.Join.tail_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Join.Pays : Rake.Tree → Nat → Nat → Nat → Prop
+'Rake.Join.Pays' does not depend on any axioms
+@Rake.Join.paid_back : ∀ {T : Rake.Tree} {s w : Nat}, 1 ≤ s → s < T.n → w ≤ T.c → Rake.Join.off T s w < T.spine
+'Rake.Join.paid_back' depends on axioms: [propext, Quot.sound]
+@Rake.Join.join_P : ∀ {T : Rake.Tree} {s w k t : Nat},
+  Rake.Join.Loose T →
+    1 ≤ s →
+      w ≤ T.c →
+        t ≤ k →
+          T.order ≤ k * k →
+            Rake.Join.Front T s w k t → Rake.Join.Pays T s w (t * (2 * k - t)) → Rake.Trim.P (k - t) → Rake.Covers T k
+'Rake.Join.join_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.join_Q : ∀ {T : Rake.Tree} {s k t : Nat},
+  Rake.Join.Loose T →
+    T.c = 0 →
+      1 ≤ s →
+        t < k →
+          T.order ≤ k * (k - 1) →
+            Rake.Join.Front T s 0 k t →
+              Rake.Join.Pays T s 0 (t * (2 * k - t - 1)) →
+                Rake.Trim.Q (k - t) → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Join.join_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Join.prefix_sum : ∀ (m : Nat) (l : List Nat), (List.map (fun b => m + b) l).sum = l.length * m + l.sum
+'Rake.Join.prefix_sum' depends on axioms: [propext, Quot.sound]
+@Rake.Join.debit_formula : ∀ {T : Rake.Tree} {s : Nat},
+  s ≤ T.n →
+    ∀ (w : Nat),
+      Rake.Join.debit T s w =
+        T.a + (List.map (fun b => T.m + b) (List.take s (Rake.Join.bits T))).sum + (s - 1) * T.c + w
+'Rake.Join.debit_formula' depends on axioms: [propext, Quot.sound]
+@Rake.Join.off_uniform : ∀ {T : Rake.Tree} {s : Nat},
+  Rake.Join.Loose T → 1 ≤ s → Rake.Join.off T s (T.c - T.a) = s * (T.c + 1)
+'Rake.Join.off_uniform' depends on axioms: [propext, Quot.sound]
+@Rake.Join.debit_uniform : ∀ {T : Rake.Tree} {s : Nat},
+  Rake.Join.Loose T → 1 ≤ s → Rake.Join.debit T s (T.c - T.a) = s * (T.m + T.c) + (List.take s (Rake.Join.bits T)).sum
+'Rake.Join.debit_uniform' depends on axioms: [propext, Quot.sound]
+@Rake.Join.off_zero : ∀ {T : Rake.Tree} {s : Nat}, Rake.Join.Loose T → T.c = 0 → 1 ≤ s → Rake.Join.off T s 0 = s
+'Rake.Join.off_zero' depends on axioms: [propext, Quot.sound]
+@Rake.Join.debit_zero : ∀ {T : Rake.Tree} {s : Nat},
+  Rake.Join.Loose T → T.c = 0 → 1 ≤ s → Rake.Join.debit T s 0 = s * T.m + (List.take s (Rake.Join.bits T)).sum
+'Rake.Join.debit_zero' depends on axioms: [propext, Quot.sound]
+Rake.Narrow.bit : Rake.Tree → Nat → Nat
+'Rake.Narrow.bit' does not depend on any axioms
+Rake.Narrow.Layout : Rake.Tree → Nat → Nat → (Nat → Nat) → Prop
+'Rake.Narrow.Layout' does not depend on any axioms
+Rake.Narrow.longs : Rake.Tree → Nat → Nat
+'Rake.Narrow.longs' does not depend on any axioms
+@Rake.Narrow.longs_eq : ∀ {T : Rake.Tree} {v : Nat},
+  v ≤ T.n → Rake.Narrow.longs T v = Rake.Radius.ones (Rake.Narrow.bit T) v
+'Rake.Narrow.longs_eq' depends on axioms: [propext, Quot.sound]
+@Rake.Narrow.order_loan : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Join.Loose T →
+    2 ≤ v → v ≤ T.n → T.c = 0 → T.m + T.c = 2 * k - v → v * (2 * k - v) + Rake.Narrow.longs T v ≤ T.order
+'Rake.Narrow.order_loan' depends on axioms: [propext, Quot.sound]
+Rake.Narrow.Borrowed : Rake.Tree → Nat → Nat → Prop
+'Rake.Narrow.Borrowed' does not depend on any axioms
+@Rake.Narrow.loan_close : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Join.Loose T →
+    2 ≤ v →
+      v ≤ T.n →
+        v ≤ k →
+          T.c = 0 →
+            T.m + T.c = 2 * k - v →
+              T.order ≤ k * k → v / 2 ≤ Rake.Narrow.longs T v → Rake.Narrow.Borrowed T k v → Rake.Covers T k
+'Rake.Narrow.loan_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.loan_room : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Join.Loose T →
+    2 ≤ v → v ≤ T.n → v ≤ k → T.c = 0 → T.m + T.c = 2 * k - v → T.order ≤ k * k → v / 2 ≤ Rake.Narrow.longs T v → v < k
+'Rake.Narrow.loan_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.FrontRule : Prop
+'Rake.Narrow.FrontRule' does not depend on any axioms
+Rake.Narrow.BorrowRule : Prop
+'Rake.Narrow.BorrowRule' does not depend on any axioms
+Rake.Narrow.ThreeRule : Prop
+'Rake.Narrow.ThreeRule' does not depend on any axioms
+@Rake.Narrow.has_long : ∀ {T : Rake.Tree} {v : Nat},
+  v ≤ T.n → (¬∀ (i : Fin T.n), ↑i < v → T.eps i = Bool.false) → 1 ≤ Rake.Narrow.longs T v
+'Rake.Narrow.has_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.has_short : ∀ {T : Rake.Tree} {v : Nat},
+  2 ≤ v → ¬(v - 1 ≤ T.n ∧ ∀ (i : Fin T.n), ↑i < v - 1 → T.eps i = Bool.true) → ∃ i, i < v ∧ Rake.Narrow.bit T i = 0
+'Rake.Narrow.has_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.padded : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Narrow.FrontRule →
+    Rake.Join.Loose T →
+      3 ≤ T.m →
+        2 ≤ v →
+          v ≤ k →
+            T.m + T.c = 2 * k - v →
+              T.c = 1 → T.a = 0 ∨ 4 ≤ v → (∃ i, i < v ∧ Rake.Narrow.bit T i = 0) → Rake.Join.Front T v 0 k v
+'Rake.Narrow.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.no_loan : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Join.Loose T →
+    2 ≤ v →
+      v ≤ k →
+        T.m + T.c = 2 * k - v →
+          T.c ≤ 1 →
+            T.order ≤ k * k →
+              (¬∀ (i : Fin T.n), ↑i < v → T.eps i = Bool.false) →
+                (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Join.Front T v 0 k v → Rake.Covers T k
+'Rake.Narrow.no_loan' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.mixed : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Narrow.FrontRule →
+    Rake.Narrow.BorrowRule →
+      Rake.Narrow.ThreeRule →
+        Rake.Join.Loose T →
+          ∀ (hn : 2 ≤ T.n),
+            3 ≤ T.m →
+              T.order ≤ k * k →
+                2 ≤ v →
+                  v ≤ k →
+                    T.m + T.c = 2 * k - v →
+                      T.a + (T.eps ⟨0, ⋯⟩).toNat ≤ v - 2 → (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Covers T k
+'Rake.Narrow.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Point : Type
+'Rake.Point' does not depend on any axioms
+Rake.Tree : Type
+'Rake.Tree' does not depend on any axioms
+Rake.Tree.legal : Rake.Tree → Prop
+'Rake.Tree.legal' does not depend on any axioms
+Rake.Tree.gate : (T : Rake.Tree) → Fin T.n → Nat
+'Rake.Tree.gate' does not depend on any axioms
+Rake.Tree.height : (T : Rake.Tree) → Fin T.n → Nat
+'Rake.Tree.height' does not depend on any axioms
+Rake.Tree.spine : Rake.Tree → Nat
+'Rake.Tree.spine' does not depend on any axioms
+Rake.Tree.order : Rake.Tree → Nat
+'Rake.Tree.order' does not depend on any axioms
+Rake.Tree.vertex : Rake.Tree → Rake.Point → Prop
+'Rake.Tree.vertex' does not depend on any axioms
+Rake.Tree.gate_inside : ∀ (T : Rake.Tree) (i : Fin T.n), T.gate i < T.spine
+'Rake.Tree.gate_inside' depends on axioms: [propext, Quot.sound]
+Rake.Tree.gate_unique : ∀ (T : Rake.Tree) {i j : Fin T.n}, T.gate i = T.gate j → i = j
+'Rake.Tree.gate_unique' depends on axioms: [propext]
+Rake.Tree.nonempty : ∀ (T : Rake.Tree), T.legal → T.vertex (0, 0)
+'Rake.Tree.nonempty' depends on axioms: [propext, Quot.sound]
+Rake.Tree.down : ∀ (T : Rake.Tree) {p : Rake.Point}, T.vertex p → ∀ {d : Nat}, d ≤ p.snd → T.vertex (p.fst, d)
+'Rake.Tree.down' does not depend on any axioms
+Rake.gap : Nat → Nat → Nat
+'Rake.gap' does not depend on any axioms
+Rake.dist : Rake.Point → Rake.Point → Nat
+'Rake.dist' does not depend on any axioms
+Rake.edge : Rake.Point → Rake.Point → Prop
+'Rake.edge' does not depend on any axioms
+Rake.edge_iff : ∀ (p q : Rake.Point), Rake.edge p q ↔ Rake.dist p q = 1
+'Rake.edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.dist_triangle : ∀ (p q z : Rake.Point), Rake.dist p z ≤ Rake.dist p q + Rake.dist q z
+'Rake.dist_triangle' depends on axioms: [propext, Quot.sound]
+Rake.Walk : Rake.Tree → Rake.Point → Rake.Point → Nat → Prop
+'Rake.Walk' does not depend on any axioms
+@Rake.walk_lb : ∀ {T : Rake.Tree} {p q : Rake.Point} {l : Nat}, Rake.Walk T p q l → Rake.dist p q ≤ l
+'Rake.walk_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.next_step : ∀ {T : Rake.Tree} {p q : Rake.Point},
+  T.vertex p → T.vertex q → p ≠ q → ∃ z, T.vertex z ∧ Rake.edge p z ∧ Rake.dist p q = Rake.dist z q + 1
+'Rake.next_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.shortest : ∀ {T : Rake.Tree} {p q : Rake.Point}, T.vertex p → T.vertex q → Rake.Walk T p q (Rake.dist p q)
+'Rake.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.budget : Nat → Nat
+'Rake.budget' does not depend on any axioms
+@Rake.budget_spec : ∀ {N : Nat}, 0 < N → ∀ (k : Nat), Rake.budget N ≤ k ↔ N ≤ k * k
+'Rake.budget_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Covers : Rake.Tree → Nat → Prop
+'Rake.Covers' does not depend on any axioms
+Rake.Target : Prop
+'Rake.Target' does not depend on any axioms
+Rake.Narrow.G : Rake.Tree → Nat → Nat
+'Rake.Narrow.G' does not depend on any axioms
+Rake.Narrow.H : Rake.Tree → Nat → Nat
+'Rake.Narrow.H' does not depend on any axioms
+Rake.Narrow.bit_le : ∀ (T : Rake.Tree) (i : Nat), Rake.Narrow.bit T i ≤ 1
+'Rake.Narrow.bit_le' depends on axioms: [propext, Quot.sound]
+@Rake.Narrow.height : ∀ {T : Rake.Tree} {i : Nat} (hi : i < T.n), T.height ⟨i, hi⟩ = Rake.Narrow.H T i
+'Rake.Narrow.height' depends on axioms: [propext]
+@Rake.Narrow.tooth : ∀ {T : Rake.Tree} {i : Nat},
+  i < T.n → ∀ {d : Nat}, d ≤ Rake.Narrow.H T i → T.vertex (Rake.Narrow.G T i, d)
+'Rake.Narrow.tooth' depends on axioms: [propext, Quot.sound]
+Rake.Narrow.step : ∀ (T : Rake.Tree) (i : Nat), Rake.Narrow.G T (i + 1) = Rake.Narrow.G T i + T.c + 1
+'Rake.Narrow.step' depends on axioms: [propext]
+@Rake.Narrow.block : ∀ {T : Rake.Tree} {v : Nat} {p : Rake.Point},
+  Rake.Join.Loose T →
+    T.c ≤ 1 →
+      1 ≤ v →
+        Rake.Join.Block T v 0 p →
+          (∃ i, i < v ∧ p.fst = Rake.Narrow.G T i ∧ p.snd ≤ Rake.Narrow.H T i) ∨
+            T.a = 1 ∧ p = (0, 0) ∨ T.c = 1 ∧ ∃ i, i + 1 < v ∧ p = (Rake.Narrow.G T i + 1, 0)
+'Rake.Narrow.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.Data : Rake.Tree → Nat → Nat → Nat → (Nat → Nat) → Prop
+'Rake.Narrow.Data' does not depend on any axioms
+Rake.Narrow.radius : Nat → Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.radius' does not depend on any axioms
+Rake.Narrow.D : Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.D' does not depend on any axioms
+Rake.Narrow.E : Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.E' does not depend on any axioms
+Rake.Narrow.paid : Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.paid' does not depend on any axioms
+Rake.Narrow.U : Rake.Tree → Nat → Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.U' does not depend on any axioms
+Rake.Narrow.big : Rake.Tree → Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.big' does not depend on any axioms
+Rake.Narrow.small : Rake.Tree → Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.small' does not depend on any axioms
+Rake.Narrow.L : Rake.Tree → Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.L' does not depend on any axioms
+Rake.Narrow.R : Rake.Tree → Nat → (Nat → Nat) → Nat → Nat
+'Rake.Narrow.R' does not depend on any axioms
+@Rake.Narrow.arm_math : ∀ {v a c m d e b s l r : Nat},
+  c ≤ 1 →
+    a ≤ c →
+      3 ≤ m →
+        v ≤ m + c →
+          1 ≤ d →
+            d < v →
+              e ≤ 1 →
+                b = Min.min (c + d - e) (if a = 1 ∧ v = 4 then d else d + 1) →
+                  s = Max.max c (d - 1) →
+                    l = s ∧ r = s ∨ d + 1 = v ∧ (l = b ∧ r = s ∨ l = s ∧ r = b) →
+                      have x := Max.max (if a = 1 ∧ 3 ≤ d then 3 else 0) l;
+                      c ≤ x ∧ c ≤ r ∧ x + e ≤ c + d ∧ r + e ≤ c + d ∧ x + r ≤ m + c + d - 1
+'Rake.Narrow.arm_math' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.arm_choice : ∀ {T : Rake.Tree} {v η : Nat} {A : Nat → Nat},
+  Rake.Narrow.Layout T v η A →
+    ∀ (i : Nat),
+      have s := Rake.Narrow.small T v A i;
+      have b := Rake.Narrow.big T v A i;
+      have x := if Rake.Narrow.D v A i + 1 = v ∧ 0 < i ∧ A (i - 1) = 0 then b else s;
+      have y := Rake.Narrow.R T v A i;
+      x = s ∧ y = s ∨ Rake.Narrow.D v A i + 1 = v ∧ (x = b ∧ y = s ∨ x = s ∧ y = b)
+'Rake.Narrow.arm_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.limits : ∀ {T : Rake.Tree} {k v η i : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A →
+    i < v →
+      v < 2 * A i + 1 →
+        T.c ≤ Rake.Narrow.L T v A i ∧
+          T.c ≤ Rake.Narrow.R T v A i ∧
+            Rake.Narrow.L T v A i + Rake.Narrow.bit T i ≤ T.c + Rake.Narrow.D v A i ∧
+              Rake.Narrow.R T v A i + Rake.Narrow.bit T i ≤ T.c + Rake.Narrow.D v A i ∧
+                Rake.Narrow.L T v A i + Rake.Narrow.R T v A i ≤ T.m + T.c + Rake.Narrow.D v A i - 1
+'Rake.Narrow.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.ball : ∀ {T : Rake.Tree} {k v η i : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A →
+    i < v →
+      v < 2 * A i + 1 →
+        ∃ z,
+          T.vertex z ∧
+            ∀ (p : Rake.Point),
+              T.vertex p →
+                Rake.Arms.Reach (Rake.Narrow.G T i) (Rake.Narrow.L T v A i) (Rake.Narrow.R T v A i) p →
+                  Rake.dist z p ≤ Rake.Narrow.radius k v A i
+'Rake.Narrow.ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.Match : Rake.Tree → Nat → Nat → (Nat → Nat) → Nat → Nat → Prop
+'Rake.Narrow.Match' does not depend on any axioms
+@Rake.Narrow.segment : ∀ {T : Rake.Tree} {g h r e u : Nat},
+  T.vertex (g, h) →
+    e ≤ h → u = h - e - 2 * r → ∃ p, T.vertex p ∧ ∀ (y : Nat), u ≤ y → y + e ≤ h → Rake.dist p (g, y) ≤ r
+'Rake.Narrow.segment' depends on axioms: [propext, Quot.sound]
+@Rake.Narrow.upper : ∀ {T : Rake.Tree} {k v η i : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A →
+    i < v →
+      2 * A i + 1 ≤ v →
+        ∃ z,
+          T.vertex z ∧
+            ∀ (y : Nat),
+              Rake.Narrow.U T v η A i ≤ y →
+                y + Rake.Narrow.paid η A i ≤ Rake.Narrow.H T i →
+                  Rake.dist z (Rake.Narrow.G T i, y) ≤ Rake.Narrow.radius k v A i
+'Rake.Narrow.upper' depends on axioms: [propext, Quot.sound]
+@Rake.Narrow.need : ∀ {T : Rake.Tree} {k v η i j : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A →
+    i < v →
+      2 * A i + 1 ≤ v →
+        Rake.Narrow.Match T v η A i j →
+          A i = 0 ∧ Rake.Narrow.D v A j + 1 = v ∧ T.c + Rake.Narrow.U T v η A i ≤ Rake.Narrow.big T v A j ∨
+            0 < A i ∧ T.c + Rake.Narrow.U T v η A i ≤ Rake.Narrow.small T v A j
+'Rake.Narrow.need' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.reach_root : ∀ {T : Rake.Tree} {k v η i j : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A →
+    i < v →
+      2 * A i + 1 ≤ v →
+        Rake.Narrow.Match T v η A i j →
+          i + 1 = j ∨ j + 1 = i →
+            ∀ {y : Nat},
+              y < Rake.Narrow.U T v η A i →
+                Rake.Arms.Reach (Rake.Narrow.G T j) (Rake.Narrow.L T v A j) (Rake.Narrow.R T v A j)
+                  (Rake.Narrow.G T i, y)
+'Rake.Narrow.reach_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.Swap : Rake.Tree → Nat → (Nat → Nat) → Prop
+'Rake.Narrow.Swap' does not depend on any axioms
+Rake.Narrow.Active : Rake.Tree → Nat → (Nat → Nat) → Nat → Prop
+'Rake.Narrow.Active' does not depend on any axioms
+@Rake.Narrow.swap_info : ∀ {T : Rake.Tree} {k v η : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A → Rake.Narrow.Swap T v A → T.c = 1 ∧ 5 ≤ v ∧ 2 * A 1 + 1 = v + 2
+'Rake.Narrow.swap_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.active_match : ∀ {T : Rake.Tree} {k v η i j : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A →
+    i < v →
+      Rake.Narrow.Active T v A i →
+        j < v → i + 1 = j ∨ j + 1 = i → Rake.Narrow.Match T v η A i j → Rake.Narrow.Active T v A j
+'Rake.Narrow.active_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.Duty : Rake.Tree → Nat → Nat → Nat → (Nat → Nat) → Nat → Rake.Point → Rake.Point → Prop
+'Rake.Narrow.Duty' does not depend on any axioms
+Rake.Narrow.Hits : Nat → Nat → Nat → (Nat → Nat) → (Nat → Rake.Point) → Rake.Point → Rake.Point → Prop
+'Rake.Narrow.Hits' does not depend on any axioms
+Rake.Narrow.Work : Rake.Tree → Nat → Nat → Nat → (Nat → Nat) → (Nat → Rake.Point) → Rake.Point → Prop
+'Rake.Narrow.Work' does not depend on any axioms
+@Rake.Narrow.origin : ∀ {T : Rake.Tree}, Rake.Join.Loose T → T.vertex (0, 0)
+'Rake.Narrow.origin' depends on axioms: [propext, Quot.sound]
+@Rake.Narrow.initial : ∀ {T : Rake.Tree} {k v η : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A →
+    ∃ w z,
+      (∀ (i : Nat), i < v → T.vertex (w i)) ∧ T.vertex z ∧ ∀ (i : Nat), i < v → Rake.Narrow.Duty T k v η A i (w i) z
+'Rake.Narrow.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.build : ∀ {T : Rake.Tree} {k v η : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A → ∃ w z, Rake.Narrow.Work T k v η A w z
+'Rake.Narrow.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.Work.pos : ∀ {T : Rake.Tree} {k v η i : Nat} {A : Nat → Nat} {w : Nat → Rake.Point} {z p : Rake.Point},
+  Rake.Narrow.Work T k v η A w z →
+    i < v →
+      Rake.Narrow.Active T v A i →
+        v < 2 * A i + 1 →
+          T.vertex p →
+            Rake.Arms.Reach (Rake.Narrow.G T i) (Rake.Narrow.L T v A i) (Rake.Narrow.R T v A i) p →
+              Rake.Narrow.Hits k v η A w z p
+'Rake.Narrow.Work.pos' does not depend on any axioms
+@Rake.Narrow.Work.col : ∀ {T : Rake.Tree} {k v η i : Nat} {A : Nat → Nat} {w : Nat → Rake.Point} {z : Rake.Point},
+  Rake.Narrow.Work T k v η A w z →
+    Rake.Narrow.Data T k v η A →
+      i < v →
+        Rake.Narrow.Active T v A i →
+          ∀ {y : Nat}, y ≤ Rake.Narrow.H T i → Rake.Narrow.Hits k v η A w z (Rake.Narrow.G T i, y)
+'Rake.Narrow.Work.col' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.Work.extraLeft : ∀ {T : Rake.Tree} {k v η i : Nat} {A : Nat → Nat} {w : Nat → Rake.Point}
+  {z p : Rake.Point},
+  Rake.Narrow.Work T k v η A w z →
+    Rake.Narrow.Data T k v η A →
+      i < v →
+        Rake.Narrow.Active T v A i →
+          T.a = 1 →
+            T.c = 1 →
+              2 * A i + 1 < v →
+                i + 1 < v →
+                  Rake.Narrow.Match T v η A i (i + 1) →
+                    v < 2 * A (i + 1) + 1 →
+                      T.vertex p → p.fst + 1 = Rake.Narrow.G T i → p.snd = 0 → Rake.Narrow.Hits k v η A w z p
+'Rake.Narrow.Work.extraLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.Work.tail : ∀ {T : Rake.Tree} {k v η : Nat} {A : Nat → Nat} {w : Nat → Rake.Point} {z : Rake.Point},
+  Rake.Narrow.Work T k v η A w z →
+    Rake.Narrow.Data T k v η A → T.a = 1 → T.vertex (0, 0) → Rake.Narrow.Hits k v η A w z (0, 0)
+'Rake.Narrow.Work.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.Work.swapGap : ∀ {T : Rake.Tree} {k v η : Nat} {A : Nat → Nat} {w : Nat → Rake.Point} {z p : Rake.Point},
+  Rake.Narrow.Work T k v η A w z →
+    Rake.Narrow.Data T k v η A →
+      Rake.Narrow.Swap T v A → T.vertex p → p.fst = 4 → p.snd = 0 → Rake.Narrow.Hits k v η A w z p
+'Rake.Narrow.Work.swapGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.Work.gap : ∀ {T : Rake.Tree} {k v η i : Nat} {A : Nat → Nat} {w : Nat → Rake.Point} {z : Rake.Point},
+  Rake.Narrow.Work T k v η A w z →
+    Rake.Narrow.Data T k v η A →
+      T.c = 1 →
+        i + 1 < v → T.vertex (Rake.Narrow.G T i + 1, 0) → Rake.Narrow.Hits k v η A w z (Rake.Narrow.G T i + 1, 0)
+'Rake.Narrow.Work.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.Work.all : ∀ {T : Rake.Tree} {k v η : Nat} {A : Nat → Nat} {w : Nat → Rake.Point} {z p : Rake.Point},
+  Rake.Narrow.Work T k v η A w z → Rake.Narrow.Data T k v η A → Rake.Join.Block T v 0 p → Rake.Narrow.Hits k v η A w z p
+'Rake.Narrow.Work.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.Paid : Rake.Tree → Nat → Nat → Nat → Prop
+'Rake.Narrow.Paid' does not depend on any axioms
+@Rake.Narrow.assemble : ∀ {T : Rake.Tree} {k v η : Nat} {A : Nat → Nat},
+  Rake.Narrow.Data T k v η A → Rake.Narrow.Paid T k v η
+'Rake.Narrow.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.front : ∀ {T : Rake.Tree} {k v : Nat} {A : Nat → Nat},
+  Rake.Join.Loose T →
+    3 ≤ T.m →
+      2 ≤ v →
+        v ≤ T.n →
+          v ≤ k →
+            T.m + T.c = 2 * k - v → T.c ≤ 1 → T.a = 0 ∨ 4 ≤ v → Rake.Narrow.Layout T v 0 A → Rake.Join.Front T v 0 k v
+'Rake.Narrow.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.borrow : ∀ {T : Rake.Tree} {k v : Nat} {A : Nat → Nat},
+  Rake.Join.Loose T →
+    3 ≤ T.m →
+      2 ≤ v →
+        v ≤ T.n →
+          v < k →
+            T.m + T.c = 2 * k - v →
+              T.c = 0 →
+                Rake.Narrow.Layout T v 1 A →
+                  ∃ f,
+                    (∀ (r : Nat), T.vertex (f r)) ∧
+                      ∀ (p : Rake.Point),
+                        Rake.Join.Block T v 0 p → ∃ r, (r = 0 ∨ k - v ≤ r ∧ r < k) ∧ Rake.dist (f r) p ≤ r
+'Rake.Narrow.borrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.local_ball : ∀ {T : Rake.Tree} {i L R r δ : Nat},
+  Rake.Join.Loose T →
+    i < T.n →
+      δ + 1 ≤ T.m + T.c →
+        2 * r + 1 = T.m + T.c + δ →
+          L + Rake.Narrow.bit T i ≤ T.c + δ →
+            R + Rake.Narrow.bit T i ≤ T.c + δ →
+              L + R ≤ 2 * r →
+                ∃ z,
+                  T.vertex z ∧
+                    ∀ (p : Rake.Point), T.vertex p → Rake.Arms.Reach (Rake.Narrow.G T i) L R p → Rake.dist z p ≤ r
+'Rake.Narrow.local_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.threeTwo : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Join.Loose T →
+    2 ≤ T.n →
+      3 ≤ T.m → 3 ≤ k → T.m + T.c = 2 * k - 3 → T.c = 1 → T.a = 1 → Rake.Narrow.bit T 0 = 0 → Rake.Join.Front T 2 1 k 2
+'Rake.Narrow.threeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.threeFull : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Join.Loose T →
+    3 ≤ T.n →
+      3 ≤ T.m →
+        3 ≤ k →
+          T.m + T.c = 2 * k - 3 →
+            T.c = 1 →
+              T.a = 1 →
+                Rake.Narrow.bit T 0 = 0 → Rake.Narrow.bit T 1 + Rake.Narrow.bit T 2 ≤ 1 → Rake.Join.Front T 3 0 k 3
+'Rake.Narrow.threeFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.three : ∀ (T : Rake.Tree) (k : Nat),
+  Rake.Join.Loose T →
+    2 ≤ T.n →
+      3 ≤ T.m →
+        T.order ≤ k * k →
+          3 ≤ k →
+            T.m + T.c = 2 * k - 3 →
+              T.c = 1 → T.a = 1 → Rake.Narrow.bit T 0 = 0 → (∀ (u : Nat), u < k → Rake.Trim.P u) → Rake.Covers T k
+'Rake.Narrow.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.front_band : ∀ {T : Rake.Tree} {s w t k : Nat},
+  Rake.Uniform.Band T (k - t) k 0 (Rake.Join.off T s w) → Rake.Join.Front T s w k t
+'Rake.Join.front_band' does not depend on any axioms
+@Rake.Join.uniform_front : ∀ {T : Rake.Tree} {t k : Nat},
+  T.legal →
+    1 ≤ t →
+      t ≤ k →
+        ∀ {x : Nat},
+          1 ≤ x →
+            x + T.c = 2 * k - t → (∀ (i : Fin T.n), ↑i < t → T.height i + 1 ≤ x) → Rake.Join.Front T t (T.c - T.a) k t
+'Rake.Join.uniform_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.middle_Q : ∀ {T : Rake.Tree} {k : Nat},
+  T.legal →
+    T.c = 0 →
+      2 ≤ k →
+        k ≤ T.m →
+          T.m ≤ 2 * k - 2 →
+            T.order ≤ k * (k - 1) →
+              (∀ (u : Nat), u < k → Rake.Trim.Q u) → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Join.middle_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.one_front : ∀ {T : Rake.Tree} {s k d : Nat},
+  T.legal →
+    T.c = 0 → 2 ≤ k → 1 ≤ s → s ≤ 2 * d + 1 → (∀ (i : Fin T.n), T.height i + d ≤ k - 1) → Rake.Join.Front T s 0 k 1
+'Rake.Join.one_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.one_Q : ∀ {T : Rake.Tree} {s k : Nat},
+  T.legal →
+    T.c = 0 →
+      2 ≤ k →
+        1 ≤ s →
+          2 * k - 2 ≤ s * T.m →
+            T.order ≤ k * (k - 1) →
+              Rake.Join.Front T s 0 k 1 →
+                (∀ (u : Nat), u < k → Rake.Trim.Q u) → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Join.one_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.low_pay : ∀ {d m : Nat}, 3 ≤ m → 1 ≤ d → 2 * (m + d) ≤ (2 * d + 1) * m
+'Rake.Join.low_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Join.low_Q : ∀ {T : Rake.Tree} {k : Nat},
+  T.legal →
+    T.c = 0 →
+      2 ≤ k →
+        3 ≤ T.m →
+          T.m ≤ k - 1 →
+            T.order ≤ k * (k - 1) →
+              (∀ (u : Nat), u < k → Rake.Trim.Q u) → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Join.low_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Join.lower_Q : Rake.Trim.LowerQRule
+'Rake.Join.lower_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Join.all_Q : ∀ (k : Nat), Rake.Trim.Q k
+'Rake.Join.all_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Strip.Left.strip : Nat → Nat → List Nat → List Nat
+'Rake.Strip.Left.strip' does not depend on any axioms
+Rake.Strip.Left.turn : Nat → Nat → Rake.Point → Rake.Point
+'Rake.Strip.Left.turn' does not depend on any axioms
+@Rake.Strip.Left.col : ∀ {a b : Nat} {l : List Nat} (x d : Nat),
+  Rake.Strip.V (Rake.Strip.Left.strip a b l) (x, d) ↔
+    x < a ∧ d = 0 ∨ x = a ∧ d ≤ b ∨ a < x ∧ Rake.Strip.V l (x - (a + 1), d)
+'Rake.Strip.Left.col' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.Left.vertex : ∀ {a b : Nat} {l : List Nat} {p : Rake.Point},
+  Rake.Strip.V (Rake.Strip.Left.strip a b l) p → Rake.Strip.V (Rake.Strip.Left.strip b a l) (Rake.Strip.Left.turn a b p)
+'Rake.Strip.Left.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.Left.domain : ∀ {a b : Nat} {l : List Nat} {p : Rake.Point},
+  Rake.Strip.V (Rake.Strip.Left.strip a b l) p → (p.fst < a → p.snd = 0) ∧ (p.fst ≤ a → p.snd ≤ b)
+'Rake.Strip.Left.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.Left.inverse : ∀ {a b : Nat} {l : List Nat} {p : Rake.Point},
+  Rake.Strip.V (Rake.Strip.Left.strip a b l) p → Rake.Strip.Left.turn b a (Rake.Strip.Left.turn a b p) = p
+'Rake.Strip.Left.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.Left.isometry : ∀ {a b : Nat} {l : List Nat} {p q : Rake.Point},
+  Rake.Strip.V (Rake.Strip.Left.strip a b l) p →
+    Rake.Strip.V (Rake.Strip.Left.strip a b l) q →
+      Rake.dist (Rake.Strip.Left.turn a b p) (Rake.Strip.Left.turn a b q) = Rake.dist p q
+'Rake.Strip.Left.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.Left.transfer : ∀ {a b : Nat} {l : List Nat} (rs : List Nat),
+  Rake.Strip.Plan (Rake.Strip.Left.strip a b l) rs → Rake.Strip.Plan (Rake.Strip.Left.strip b a l) rs
+'Rake.Strip.Left.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.Left.smallCons : ∀ {a : Nat} {l : List Nat}, Rake.Strip.Small (a :: l) ↔ a ≤ 2 ∧ Rake.Strip.Small l
+'Rake.Strip.Left.smallCons' depends on axioms: [propext]
+@Rake.Strip.Left.sumStrip : ∀ {a b : Nat} {l : List Nat},
+  Rake.Strip.mass (Rake.Strip.Left.strip a b l) = Rake.Strip.mass (Rake.Strip.Left.strip b a l)
+'Rake.Strip.Left.sumStrip' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.Left.normPair : ∀ {a : Nat} {l : List Nat}, a ≤ 1 → Rake.Strip.Small l → Rake.Strip.Norm (0 :: a :: l)
+'Rake.Strip.Left.normPair' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.Left.pair : ∀ {a : Nat} {l u : List Nat},
+  a ≤ 1 →
+    Rake.Strip.Small l →
+      Rake.Strip.mass (0 :: a :: l) = Rake.Strip.mass u →
+        (∀ (rs : List Nat), Rake.Strip.Plan (0 :: a :: l) rs → Rake.Strip.Plan u rs) →
+          ∃ t,
+            t ≠ [] ∧
+              Rake.Strip.Small t ∧
+                Rake.Strip.Norm t ∧
+                  Rake.Strip.mass t = Rake.Strip.mass u ∧ ∀ (rs : List Nat), Rake.Strip.Plan t rs → Rake.Strip.Plan u rs
+'Rake.Strip.Left.pair' depends on axioms: [propext, Quot.sound]
+Rake.Strip.normalize : ∀ (l : List Nat),
+  l ≠ [] →
+    Rake.Strip.Small l →
+      ∃ t,
+        t ≠ [] ∧
+          Rake.Strip.Small t ∧
+            Rake.Strip.Norm t ∧
+              Rake.Strip.mass t = Rake.Strip.mass l ∧ ∀ (rs : List Nat), Rake.Strip.Plan t rs → Rake.Strip.Plan l rs
+'Rake.Strip.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.Order : Nat → Nat → Nat → (Nat → Nat) → Prop
+'Rake.Narrow.Order' does not depend on any axioms
+@Rake.Narrow.Order.mirror : ∀ {v a b : Nat} {A : Nat → Nat},
+  Rake.Narrow.Order v a b A → a < v → b < v → Rake.Narrow.Order v (v - 1 - a) (v - 1 - b) fun i => A (v - 1 - i)
+'Rake.Narrow.Order.mirror' depends on axioms: [propext, Quot.sound]
+Rake.Narrow.wing : Nat → Nat → Nat → Nat → Nat
+'Rake.Narrow.wing' does not depend on any axioms
+Rake.Narrow.Good : Nat → Nat → Nat → Prop
+'Rake.Narrow.Good' does not depend on any axioms
+@Rake.Narrow.Good.shape : ∀ {v k len d : Nat},
+  Rake.Narrow.Good v k len →
+    1 ≤ d →
+      d ≤ len →
+        d % 2 = 0 ∧
+            Rake.Narrow.wing v k len d = k + d / 2 ∧
+              0 < Rake.Narrow.wing v k len d ∧ 2 * Rake.Narrow.wing v k len d < v ∨
+          d % 2 = 1 ∧
+            v < 2 * Rake.Narrow.wing v k len d + 1 ∧
+              Rake.Narrow.wing v k len d < v ∧
+                (d = len ∧ 2 * Rake.Narrow.wing v k len d = v ∨
+                  d < len ∧ Rake.Narrow.wing v k len d + (k + (d + 1) / 2) = v ∧ v < 2 * Rake.Narrow.wing v k len d)
+'Rake.Narrow.Good.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.Good.inj : ∀ {v i j k len : Nat},
+  Rake.Narrow.Good v k len →
+    1 ≤ i → i ≤ len → 1 ≤ j → j ≤ len → Rake.Narrow.wing v k len i = Rake.Narrow.wing v k len j → i = j
+'Rake.Narrow.Good.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.Good.support : ∀ {v i k len : Nat},
+  Rake.Narrow.Good v k len →
+    1 ≤ i →
+      i ≤ len →
+        2 * Rake.Narrow.wing v k len i + 1 ≤ v →
+          1 < i ∧
+            v < 2 * Rake.Narrow.wing v k len (i - 1) + 1 ∧
+              Rake.Narrow.wing v k len i + Rake.Narrow.wing v k len (i - 1) = v
+'Rake.Narrow.Good.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.separate : ∀ {v i j u w : Nat},
+  Rake.Narrow.Good v 0 u →
+    Rake.Narrow.Good v (u / 2) w →
+      u + 1 + w = v → 1 ≤ i → i ≤ u → 1 ≤ j → j ≤ w → Rake.Narrow.wing v 0 u i ≠ Rake.Narrow.wing v (u / 2) w j
+'Rake.Narrow.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.pattern : Nat → Nat → Nat → Nat
+'Rake.Narrow.pattern' does not depend on any axioms
+@Rake.Narrow.pattern_order : ∀ {v a : Nat},
+  a + 1 < v → v % 2 = 0 ∨ a % 2 = 0 → (2 < v → a + 2 < v) → Rake.Narrow.Order v a (a + 1) (Rake.Narrow.pattern v a)
+'Rake.Narrow.pattern_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.order_bit_le : ∀ (T : Rake.Tree) (i : Nat), Rake.Narrow.bit T i ≤ 1
+'Rake.Narrow.order_bit_le' depends on axioms: [propext, Quot.sound]
+@Rake.Narrow.Order.layout : ∀ {v a b : Nat} {A : Nat → Nat},
+  Rake.Narrow.Order v a b A →
+    ∀ (T : Rake.Tree) (η : Nat),
+      a < v →
+        b < v →
+          a + 1 = b ∨ b + 1 = a →
+            Rake.Narrow.bit T a + Rake.Narrow.bit T b ≤ T.c + η →
+              (v = 4 → T.a = 1 → Rake.Narrow.bit T a = 0) → Rake.Narrow.Layout T v η A
+'Rake.Narrow.Order.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Narrow.Start : Nat → Nat → Nat → Prop
+'Rake.Narrow.Start' does not depend on any axioms
+@Rake.Narrow.arrange : ∀ {v a b : Nat} (T : Rake.Tree) (η : Nat),
+  Rake.Narrow.Start v a b →
+    Rake.Narrow.bit T a + Rake.Narrow.bit T b ≤ T.c + η →
+      (v = 4 → T.a = 1 → Rake.Narrow.bit T a = 0) → ∃ A, Rake.Narrow.Layout T v η A
+'Rake.Narrow.arrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.consecutive : ∀ {v i : Nat} (T : Rake.Tree),
+  i + 1 < v → Rake.Narrow.bit T i + Rake.Narrow.bit T (i + 1) = 0 → ∃ A, Rake.Narrow.Layout T v 0 A
+'Rake.Narrow.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Narrow.one_short : ∀ {v i : Nat} (T : Rake.Tree) (η : Nat),
+  2 ≤ v → i < v → Rake.Narrow.bit T i = 0 → 1 ≤ T.c + η → ∃ A, Rake.Narrow.Layout T v η A
+'Rake.Narrow.one_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Vertex : Nat → Nat → Nat → Nat → Nat → Nat → Nat → Prop
+'Rake.Pair.Vertex' does not depend on any axioms
+Rake.Pair.dist : Nat → Nat → Nat → Nat
+'Rake.Pair.dist' does not depend on any axioms
+Rake.Pair.Covered : Nat → Nat → Nat → Nat → Nat → Nat → Nat → Prop
+'Rake.Pair.Covered' does not depend on any axioms
+Rake.Pair.Single : Nat → Nat → Nat → Nat → Nat → Nat → Prop
+'Rake.Pair.Single' does not depend on any axioms
+@Rake.Pair.dist_iff : ∀ {p x y s : Nat}, Rake.Pair.dist p x y ≤ s ↔ x + y ≤ p + s ∧ p + y ≤ x + s
+'Rake.Pair.dist_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.single : ∀ {a b g d e R : Nat},
+  b ≤ a → e ≤ d → a + b ≤ 2 * R → d + e ≤ 2 * R → a + g + d ≤ 2 * R → Rake.Pair.Single a b g d e R
+'Rake.Pair.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.Single.covered : ∀ {a b g d e r R : Nat}, Rake.Pair.Single a b g d e R → Rake.Pair.Covered a b g d e r R
+'Rake.Pair.Single.covered' does not depend on any axioms
+@Rake.Pair.orient_left : ∀ {a b g d e r R : Nat},
+  b ≤ a →
+    e ≤ d →
+      a + b ≤ 2 * R →
+        d + e ≤ 2 * R →
+          r ≤ R → a + g + d ≤ 2 * r + 2 * R + 1 → a + b ≤ 2 * r ∨ d + g + b ≤ 2 * R → Rake.Pair.Covered a b g d e r R
+'Rake.Pair.orient_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.reflect : ∀ {a b g d e r R : Nat}, Rake.Pair.Covered d e g a b r R → Rake.Pair.Covered a b g d e r R
+'Rake.Pair.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.orient_right : ∀ {a b g d e r R : Nat},
+  b ≤ a →
+    e ≤ d →
+      a + b ≤ 2 * R →
+        d + e ≤ 2 * R →
+          r ≤ R → a + g + d ≤ 2 * r + 2 * R + 1 → d + e ≤ 2 * r ∨ a + g + e ≤ 2 * R → Rake.Pair.Covered a b g d e r R
+'Rake.Pair.orient_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.obstructed : ∀ {a b g d e r R : Nat},
+  b ≤ a →
+    e ≤ d →
+      a + b ≤ 2 * R →
+        d + e ≤ 2 * R →
+          r ≤ R →
+            a + g + d ≤ 2 * r + 2 * R + 1 →
+              ¬Rake.Pair.Covered a b g d e r R →
+                2 * r + 1 ≤ a + b ∧ 2 * R + 1 ≤ d + g + b ∧ 2 * r + 1 ≤ d + e ∧ 2 * R + 1 ≤ a + g + e
+'Rake.Pair.obstructed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.small_order : ∀ {a b g d e r R : Nat},
+  b ≤ a →
+    e ≤ d →
+      a + b ≤ 2 * R →
+        d + e ≤ 2 * R → r ≤ R → a + g + d + 1 + b + e ≤ 2 * r + 2 * R + 2 → Rake.Pair.Covered a b g d e r R
+'Rake.Pair.small_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.zero_arm : ∀ {a b g d e r R : Nat},
+  b ≤ a →
+    e ≤ d →
+      a + b ≤ 2 * R →
+        d + e ≤ 2 * R → r ≤ R → a + g + d ≤ 2 * r + 2 * R + 1 → b = 0 ∨ e = 0 → Rake.Pair.Covered a b g d e r R
+'Rake.Pair.zero_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Block : Nat → Nat → Nat → Nat → Nat → Nat → Nat → Prop
+'Rake.Pair.Block' does not depend on any axioms
+@Rake.Pair.balanced : ∀ {r R q c l w h : Nat},
+  l + w = c → q = h + 1 + c → r ≤ R → r + R + 1 = q → Rake.Pair.Block h l c h w r R
+'Rake.Pair.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Radii : Nat → Nat → Nat → Nat → Prop
+'Rake.Pair.Radii' does not depend on any axioms
+@Rake.Pair.wide_bounds : ∀ {r R D m c l w h k : Nat},
+  2 ≤ m →
+    2 ≤ c →
+      h ≤ m →
+        k ≤ m →
+          l + w ≤ c →
+            Rake.Pair.Radii (m + c) D r R →
+              Max.max h l + Min.min h l ≤ 2 * R ∧
+                Max.max k w + Min.min k w ≤ 2 * R ∧ Max.max h l + (c + 1) + Max.max k w ≤ 2 * r + 2 * R + 1
+'Rake.Pair.wide_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.exceptional : ∀ {r R D m c l w h k : Nat},
+  2 ≤ m →
+    2 ≤ c →
+      h ≤ m →
+        k ≤ m → l + w ≤ c → Rake.Pair.Radii (m + c) D r R → ¬Rake.Pair.Block h l c k w r R → c ≤ 2 * D ∧ 2 * D ≤ c + 2
+'Rake.Pair.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.normal : ∀ {r R D m c l w h k : Nat},
+  2 ≤ m →
+    2 ≤ c →
+      h ≤ m →
+        k ≤ m → l + w ≤ c → Rake.Pair.Radii (m + c) D r R → ¬(c ≤ 2 * D ∧ 2 * D ≤ c + 2) → Rake.Pair.Block h l c k w r R
+'Rake.Pair.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.unique_index : ∀ {D c v i j D' : Nat},
+  D + 2 * i + 1 = v → D' + 2 * j + 1 = v → c ≤ 2 * D ∧ 2 * D ≤ c + 2 → c ≤ 2 * D' ∧ 2 * D' ≤ c + 2 → i = j
+'Rake.Pair.unique_index' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.extreme : ∀ {r R D m c l w h k : Nat},
+  2 ≤ m →
+    2 ≤ c → h ≤ m → k ≤ m → l + w ≤ c → Rake.Pair.Radii (m + c) D r R → l = 0 ∨ w = 0 → Rake.Pair.Block h l c k w r R
+'Rake.Pair.extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.trim_last : ∀ {r R D m c l w h k u z : Nat},
+  2 ≤ m →
+    2 ≤ c →
+      h ≤ m →
+        k ≤ m →
+          h + 1 = m + u →
+            k + 1 = m + z →
+              l + w = c →
+                Rake.Pair.Radii (m + c) D r R →
+                  have t := Min.min w (u + z);
+                  t ≤ u + z ∧ w - t + t = w ∧ Rake.Pair.Block h l c k (w - t) r R
+'Rake.Pair.trim_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.shifted : ∀ {r R D m c h k : Nat},
+  2 ≤ m → 2 ≤ c → h ≤ m → k ≤ m → Rake.Pair.Radii (m + c) D r R → c + 1 ≤ D → Rake.Pair.Block h c c k 1 r R
+'Rake.Pair.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Pair.Gate : Nat → Nat → Nat → Nat → Prop
+'Rake.Pair.Gate' does not depend on any axioms
+@Rake.Pair.gate : ∀ {R l w h : Nat}, h + l ≤ 2 * R → h + w ≤ 2 * R → l + w ≤ 2 * R → Rake.Pair.Gate h l w R
+'Rake.Pair.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.gate_small : ∀ {R l w h : Nat}, h + l + w + 1 ≤ 2 * R + 1 → Rake.Pair.Gate h l w R
+'Rake.Pair.gate_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.gate_interior : ∀ {R l w h : Nat}, 0 < h → 0 < l → 0 < w → h + l + w + 1 ≤ 2 * R + 2 → Rake.Pair.Gate h l w R
+'Rake.Pair.gate_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.gate_trim : ∀ {R m c : Nat},
+  1 ≤ c → 2 * R + 1 = m + c → Rake.Pair.Gate m 0 (c - 1) R ∧ Rake.Pair.Gate m (c - 1) 0 R
+'Rake.Pair.gate_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.Walk : {V : Type} → (V → V → Prop) → V → V → Nat → Prop
+'Rake.Pair.Walk' does not depend on any axioms
+@Rake.Pair.Ball : {V : Type} → (V → V → Prop) → V → Nat → V → Prop
+'Rake.Pair.Ball' does not depend on any axioms
+@Rake.Pair.Chart : {V : Type} → (V → V → Prop) → Nat → Nat → Nat → Nat → Nat → Type
+'Rake.Pair.Chart' does not depend on any axioms
+@Rake.Pair.Chart.axis : ∀ {a b g d e : Nat} {V : Type} {E : V → V → Prop} (C : Rake.Pair.Chart E a b g d e) {p x : Nat},
+  p ≤ a + g + d → x ≤ a + g + d → Rake.Pair.Walk E (C.point p 0) (C.point x 0) (x - p + (p - x))
+'Rake.Pair.Chart.axis' depends on axioms: [propext, Quot.sound]
+@Rake.Pair.Chart.walk : ∀ {a b g d e : Nat} {V : Type} {E : V → V → Prop} (C : Rake.Pair.Chart E a b g d e)
+  {p x y : Nat},
+  p ≤ a + g + d → Rake.Pair.Vertex a b g d e x y → Rake.Pair.Walk E (C.point p 0) (C.point x y) (Rake.Pair.dist p x y)
+'Rake.Pair.Chart.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.Chart.cover : ∀ {a b g d e r R : Nat} {V : Type} {E : V → V → Prop} (C : Rake.Pair.Chart E a b g d e),
+  Rake.Pair.Covered a b g d e r R →
+    ∃ p P,
+      p ≤ a + g + d ∧
+        P ≤ a + g + d ∧
+          ∀ (x y : Nat),
+            Rake.Pair.Vertex a b g d e x y →
+              Rake.Pair.Ball E (C.point p 0) r (C.point x y) ∨ Rake.Pair.Ball E (C.point P 0) R (C.point x y)
+'Rake.Pair.Chart.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Pair.Chart.single : ∀ {a b g d e R : Nat} {V : Type} {E : V → V → Prop} (C : Rake.Pair.Chart E a b g d e),
+  Rake.Pair.Single a b g d e R →
+    ∃ P, P ≤ a + g + d ∧ ∀ (x y : Nat), Rake.Pair.Vertex a b g d e x y → Rake.Pair.Ball E (C.point P 0) R (C.point x y)
+'Rake.Pair.Chart.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.GraphCover : Rake.Tree → Nat → Prop
+'Rake.GraphCover' does not depend on any axioms
+Rake.cover_iff_graph : ∀ (T : Rake.Tree) (k : Nat), Rake.Covers T k ↔ Rake.GraphCover T k
+'Rake.cover_iff_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.square_partition : ∀ (k x : Nat), x < k * k → ∃ r, ↑r * ↑r ≤ x ∧ x ≤ ↑r * ↑r + 2 * ↑r
+'Rake.square_partition' depends on axioms: [propext, Quot.sound]
+@Rake.path_cover : ∀ {T : Rake.Tree} {k : Nat},
+  (∀ (p : Rake.Point), T.vertex p → p.snd = 0) → 0 < T.spine → T.spine ≤ k * k → Rake.Covers T k
+'Rake.path_cover' depends on axioms: [propext, Quot.sound]
+@Rake.zero_teeth : ∀ {T : Rake.Tree},
+  T.legal → T.m = 1 → (∀ (i : Fin T.n), T.eps i = Bool.false) → Rake.Covers T (Rake.budget T.order)
+'Rake.zero_teeth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Strip.split_sum : ∀ (l : List Nat) (i : Nat), (List.take i l).sum + (List.drop i l).sum = l.sum
+'Rake.Strip.split_sum' depends on axioms: [propext]
+Rake.Strip.take_mono : ∀ (l : List Nat) {i j : Nat}, i ≤ j → (List.take i l).sum ≤ (List.take j l).sum
+'Rake.Strip.take_mono' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.count : ∀ {l : List Nat} {i j : Nat} (hi : i < l.length),
+  i < j → (List.take i l).sum + l[i] ≤ (List.take j l).sum
+'Rake.Strip.count' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.count_all : ∀ {l : List Nat} {i : Nat} (hi : i < l.length), (List.take i l).sum + l[i] ≤ l.sum
+'Rake.Strip.count_all' depends on axioms: [propext, Quot.sound]
+Rake.Strip.Fail : List Nat → Nat → Prop
+'Rake.Strip.Fail' does not depend on any axioms
+@Rake.Strip.two_bad : ∀ {l : List Nat} {r t : Nat},
+  Rake.Strip.Small l →
+    Rake.Strip.Norm l →
+      Rake.Strip.Fail l r →
+        Rake.Strip.Fail l t →
+          r < t →
+            0 < r ∧
+              ∃ i j hi hj,
+                i = 2 * r ∧ j + 1 = 2 * t ∧ l[i] = 1 ∧ l[j] = 2 ∧ (List.take i l).sum = 0 ∧ (List.take j l).sum = 1
+'Rake.Strip.two_bad' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.incompatible : ∀ {l : List Nat} {r s t : Nat},
+  Rake.Strip.Small l →
+    Rake.Strip.Norm l → Rake.Strip.Fail l r → Rake.Strip.Fail l s → Rake.Strip.Fail l t → r < s → s < t → False
+'Rake.Strip.incompatible' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.three_bad : ∀ {l : List Nat} {r s t : Nat},
+  Rake.Strip.Small l →
+    Rake.Strip.Norm l → Rake.Strip.Fail l r → Rake.Strip.Fail l s → Rake.Strip.Fail l t → r ≠ s → r ≠ t → s ≠ t → False
+'Rake.Strip.three_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.double_cover : ∀ {l : List Nat} {r t : Nat},
+  Rake.Strip.Small l →
+    Rake.Strip.Norm l →
+      Rake.Strip.Fail l r →
+        Rake.Strip.Fail l t → r < t → Rake.Strip.mass l ≤ 2 * r + 1 + (2 * t + 1) → Rake.Strip.Plan l [r, t]
+'Rake.Strip.double_cover' depends on axioms: [propext, Quot.sound]
+Rake.Strip.first_cut : ∀ (l : List Nat) (r : Nat),
+  ¬Rake.Strip.Fail l r →
+    ∃ f,
+      f ≤ l.length ∧
+        (∀ (x : Nat) (hx : x < l.length), x < f → x + l[x] ≤ 2 * r) ∧
+          (f = l.length ∨ 2 * r + 1 ≤ f + (List.take f l).sum)
+'Rake.Strip.first_cut' depends on axioms: [propext, Quot.sound]
+@Rake.Strip.prefix_ball : ∀ {l : List Nat} {r : Nat},
+  l ≠ [] →
+    Rake.Strip.Small l →
+      Rake.Strip.Norm l →
+        ∀ {f : Nat},
+          (∀ (x : Nat) (hx : x < l.length), x < f → x + l[x] ≤ 2 * r) →
+            ∃ z, Rake.Strip.V l z ∧ ∀ (p : Rake.Point), Rake.Strip.V l p → p.fst < f → Rake.dist z p ≤ r
+'Rake.Strip.prefix_ball' depends on axioms: [propext, Quot.sound]
+Rake.Strip.Step : Nat → Prop
+'Rake.Strip.Step' does not depend on any axioms
+@Rake.Strip.good : ∀ {l : List Nat} {r : Nat},
+  l ≠ [] →
+    Rake.Strip.Small l →
+      Rake.Strip.Norm l →
+        ∀ {rs : List Nat},
+          ¬Rake.Strip.Fail l r →
+            (r :: rs).Nodup →
+              Rake.Strip.mass l ≤ Rake.Radius.cost (r :: rs) →
+                Rake.Strip.Step (rs.length + 1) → Rake.Strip.Plan l (r :: rs)
+'Rake.Strip.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.K : Nat → Nat → Nat
+'Rake.Radius.K' does not depend on any axioms
+Rake.Radius.j : Nat → Nat → Nat → Nat
+'Rake.Radius.j' does not depend on any axioms
+Rake.Radius.L : Nat → Nat → Nat → Nat
+'Rake.Radius.L' does not depend on any axioms
+Rake.Radius.cap : Nat → Nat
+'Rake.Radius.cap' does not depend on any axioms
+Rake.Radius.cost : List Nat → Nat
+'Rake.Radius.cost' does not depend on any axioms
+Rake.Radius.interval : Nat → Nat → List Nat
+'Rake.Radius.interval' does not depend on any axioms
+Rake.Radius.lo : Nat → Nat → Nat
+'Rake.Radius.lo' does not depend on any axioms
+Rake.Radius.hi : Nat → Nat → Nat
+'Rake.Radius.hi' does not depend on any axioms
+Rake.Radius.rem : Nat → Nat → Nat → Nat → List Nat
+'Rake.Radius.rem' does not depend on any axioms
+Rake.Radius.Used : Nat → Nat → Nat → Nat → Prop
+'Rake.Radius.Used' does not depend on any axioms
+@Rake.Radius.mem_interval : ∀ {a b r : Nat}, r ∈ Rake.Radius.interval a b ↔ a ≤ r ∧ r < b
+'Rake.Radius.mem_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.cost_append : ∀ (rs ts : List Nat), Rake.Radius.cost (rs ++ ts) = Rake.Radius.cost rs + Rake.Radius.cost ts
+'Rake.Radius.cost_append' depends on axioms: [propext]
+Rake.Radius.cost_range : ∀ (a len : Nat), Rake.Radius.cost (List.range' a len) + a * a = (a + len) * (a + len)
+'Rake.Radius.cost_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.cost_interval : ∀ {a b : Nat}, a ≤ b → Rake.Radius.cost (Rake.Radius.interval a b) + a * a = b * b
+'Rake.Radius.cost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.Fits : Nat → Nat → Nat → Nat → Prop
+'Rake.Radius.Fits' does not depend on any axioms
+@Rake.Radius.Fits.bounds : ∀ {k n s z i : Nat},
+  Rake.Radius.Fits z k n s →
+    i < n →
+      z ≤ Rake.Radius.lo s i ∧
+        Rake.Radius.lo s i < s + n ∧ s + n ≤ k - n ∧ k - n ≤ Rake.Radius.hi k i ∧ Rake.Radius.hi k i < k
+'Rake.Radius.Fits.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.Fits.lower_inj : ∀ {s i t : Nat}, Rake.Radius.lo s i = Rake.Radius.lo s t → i = t
+'Rake.Radius.Fits.lower_inj' depends on axioms: [propext]
+@Rake.Radius.Fits.upper_inj : ∀ {k n s z i t : Nat},
+  Rake.Radius.Fits z k n s → i < n → t < n → Rake.Radius.hi k i = Rake.Radius.hi k t → i = t
+'Rake.Radius.Fits.upper_inj' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.Fits.separate : ∀ {k n s z i t : Nat},
+  Rake.Radius.Fits z k n s → i < n → t < n → Rake.Radius.lo s i < Rake.Radius.hi k t
+'Rake.Radius.Fits.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.Fits.pair_cap : ∀ {k n s z i : Nat},
+  Rake.Radius.Fits z k n s →
+    i < n → Rake.Radius.cap (Rake.Radius.lo s i) + Rake.Radius.cap (Rake.Radius.hi k i) = 2 * (k + s)
+'Rake.Radius.Fits.pair_cap' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.Fits.used_iff : ∀ {r k n s z : Nat},
+  Rake.Radius.Fits z k n s → (Rake.Radius.Used k n s r ↔ s ≤ r ∧ r < s + n ∨ k - n ≤ r ∧ r < k)
+'Rake.Radius.Fits.used_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.Fits.rem_iff : ∀ {r k n s z : Nat},
+  Rake.Radius.Fits z k n s → (r ∈ Rake.Radius.rem z k n s ↔ r ∈ Rake.Radius.interval z k ∧ ¬Rake.Radius.Used k n s r)
+'Rake.Radius.Fits.rem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.Fits.nodup_rem : ∀ (z k n s : Nat), (Rake.Radius.rem z k n s).Nodup
+'Rake.Radius.Fits.nodup_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.Fits.length_rem : ∀ {k n s z : Nat},
+  Rake.Radius.Fits z k n s → (Rake.Radius.rem z k n s).length + 2 * n + z = k
+'Rake.Radius.Fits.length_rem' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.Fits.cost_rem : ∀ {k n s z : Nat},
+  Rake.Radius.Fits z k n s → Rake.Radius.cost (Rake.Radius.rem z k n s) + n * (2 * (k + s)) + z * z = k * k
+'Rake.Radius.Fits.cost_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.Fits.at_K : ∀ (k n z : Nat),
+  Rake.Radius.rem z k n (Rake.Radius.K k n) = Rake.Radius.interval z (Rake.Radius.K k n)
+'Rake.Radius.Fits.at_K' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.suffix_cost : ∀ {k t : Nat}, t ≤ k → k * k = (k - t) * (k - t) + t * (2 * k - t)
+'Rake.Radius.suffix_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.suffix_budget : ∀ {k t N H : Nat}, t ≤ k → N ≤ k * k → t * (2 * k - t) ≤ H → N - H ≤ (k - t) * (k - t)
+'Rake.Radius.suffix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.room_of_order : ∀ {k n m : Nat}, 0 < n → 2 * k < m → n * m ≤ k * k → 2 * n < k
+'Rake.Radius.room_of_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.j_le : ∀ (k n m : Nat), Rake.Radius.j k n m ≤ Rake.Radius.K k n
+'Rake.Radius.j_le' depends on axioms: [propext, Quot.sound]
+Rake.Radius.j_shift : ∀ (k n v : Nat), 1 ≤ v → Rake.Radius.j k n (2 * k + v) = Min.min (Rake.Radius.K k n) ((v - 1) / 2)
+'Rake.Radius.j_shift' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.trim_fits : ∀ {k n z m : Nat},
+  2 * n < k → z ≤ 1 → 2 * k + 2 * z < m → Rake.Radius.Fits z k n (Rake.Radius.j k n m)
+'Rake.Radius.trim_fits' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.trim_lt : ∀ {k m : Nat}, 2 * k < m → ∀ (n : Nat), Rake.Radius.L k n m < m
+'Rake.Radius.trim_lt' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.trim_tooth : ∀ {k m : Nat},
+  2 * k < m →
+    ∀ (n e : Nat),
+      m - Rake.Radius.L k n m + e ≥ 1 ∧
+        m + e = m - Rake.Radius.L k n m + e + Rake.Radius.L k n m ∧
+          m + e - 1 = m - Rake.Radius.L k n m + e - 1 + Rake.Radius.L k n m
+'Rake.Radius.trim_tooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.trim_count : ∀ {k m : Nat},
+  2 * k < m → ∀ (n X : Nat), n * m + X = n * (m - Rake.Radius.L k n m) + X + n * Rake.Radius.L k n m
+'Rake.Radius.trim_count' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.trim_small : ∀ {k n m : Nat},
+  2 * k < m → Rake.Radius.j k n m < Rake.Radius.K k n → m - Rake.Radius.L k n m = 1 ∨ m - Rake.Radius.L k n m = 2
+'Rake.Radius.trim_small' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.trim_height : ∀ {k n m e : Nat},
+  e ≤ 1 → 2 * k < m → Rake.Radius.j k n m < Rake.Radius.K k n → m - Rake.Radius.L k n m + e - 1 ≤ 2
+'Rake.Radius.trim_height' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.trim_budget : ∀ {k n z m N : Nat},
+  Rake.Radius.Fits z k n (Rake.Radius.j k n m) →
+    N + z * z ≤ k * k → N - n * Rake.Radius.L k n m ≤ Rake.Radius.cost (Rake.Radius.rem z k n (Rake.Radius.j k n m))
+'Rake.Radius.trim_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.full_payment : ∀ {k n : Nat},
+  2 * n ≤ k → n * (2 * (k + Rake.Radius.K k n)) + Rake.Radius.K k n * Rake.Radius.K k n = k * k
+'Rake.Radius.full_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.trim_exact : ∀ {k n m : Nat},
+  2 * n ≤ k →
+    Rake.Radius.j k n m = Rake.Radius.K k n → n * Rake.Radius.L k n m = k * k - Rake.Radius.K k n * Rake.Radius.K k n
+'Rake.Radius.trim_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.q_eq : ∀ (k : Nat), k * (k - 1) = k * k - k
+'Rake.Radius.q_eq' depends on axioms: [propext]
+Rake.Radius.q_add : ∀ (k : Nat), k * (k - 1) + k = k * k
+'Rake.Radius.q_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.trim_recur : ∀ {k n m N E : Nat},
+  2 * n ≤ k →
+    Rake.Radius.j k n m = Rake.Radius.K k n →
+      N + E ≤ k * k → n * m ≤ N → 2 * k < m → N - n * Rake.Radius.L k n m + E ≤ Rake.Radius.K k n * Rake.Radius.K k n
+'Rake.Radius.trim_recur' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.trim_recur_Q : ∀ {k n m N E : Nat},
+  2 * n ≤ k →
+    Rake.Radius.j k n m = Rake.Radius.K k n →
+      N + E ≤ k * k →
+        n * m ≤ N →
+          2 * k < m → Rake.Radius.K k n ≤ E → N - n * Rake.Radius.L k n m ≤ Rake.Radius.K k n * (Rake.Radius.K k n - 1)
+'Rake.Radius.trim_recur_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.K_bounds : ∀ {k n : Nat}, 0 < n → 2 * n < k → 0 < Rake.Radius.K k n ∧ Rake.Radius.K k n < k
+'Rake.Radius.K_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.trim_P : ∀ {k n m N : Nat},
+  0 < n →
+    2 * k < m →
+      n * m ≤ N →
+        N ≤ k * k →
+          Rake.Radius.Fits 0 k n (Rake.Radius.j k n m) ∧
+            0 < Rake.Radius.K k n ∧
+              Rake.Radius.K k n < k ∧
+                Rake.Radius.L k n m < m ∧
+                  (Rake.Radius.j k n m < Rake.Radius.K k n ∧
+                      m - Rake.Radius.L k n m ≤ 2 ∧
+                        N - n * Rake.Radius.L k n m ≤ Rake.Radius.cost (Rake.Radius.rem 0 k n (Rake.Radius.j k n m)) ∨
+                    Rake.Radius.j k n m = Rake.Radius.K k n ∧
+                      Rake.Radius.rem 0 k n (Rake.Radius.j k n m) = Rake.Radius.interval 0 (Rake.Radius.K k n) ∧
+                        N - n * Rake.Radius.L k n m ≤ Rake.Radius.K k n * Rake.Radius.K k n)
+'Rake.Radius.trim_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.ReducedQ : Nat → Nat → Nat → Nat → Prop
+'Rake.Radius.ReducedQ' does not depend on any axioms
+@Rake.Radius.trim_reserved : ∀ {k n m N E : Nat},
+  0 < n → 2 * k + 2 < m → n * m ≤ N → N + E ≤ k * k → 1 ≤ E → Rake.Radius.j k n m ≤ E → Rake.Radius.ReducedQ k n m N
+'Rake.Radius.trim_reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.trim_Q : ∀ {k n m N : Nat},
+  0 < n → 2 * k + 2 < m → n * m ≤ N → N ≤ k * (k - 1) → Rake.Radius.ReducedQ k n m N
+'Rake.Radius.trim_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.top_pairs : ∀ {k n : Nat},
+  2 * n < k →
+    Rake.Radius.Fits 1 k n (Rake.Radius.K k n) ∧
+      (∀ (r : Nat), Rake.Radius.Used k n (Rake.Radius.K k n) r ↔ r ∈ Rake.Radius.interval (Rake.Radius.K k n) k) ∧
+        ∀ (i : Nat),
+          i < n →
+            Rake.Radius.cap (Rake.Radius.lo (Rake.Radius.K k n) i) + Rake.Radius.cap (Rake.Radius.hi k i) = 4 * (k - n)
+'Rake.Radius.top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.tight_count : ∀ {k n : Nat}, Rake.Radius.K k n = 1 → n * (2 * k + 2) + 1 = k * k
+'Rake.Radius.tight_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.prefix_surplus : ∀ {v E : Nat}, 2 ≤ v → v / 2 ≤ E → 1 ≤ E ∧ (v - 1) / 2 ≤ E
+'Rake.Radius.prefix_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.borrow_budget : ∀ {k N v E : Nat},
+  2 ≤ v →
+    v ≤ k →
+      v / 2 ≤ E →
+        v * (2 * k - v) + E + N ≤ k * k →
+          1 ≤ k - v ∧
+            2 * k - v = 2 * (k - v) + v ∧
+              N + E ≤ (k - v) * (k - v) ∧
+                ∀ (r : Nat),
+                  r ∈ Rake.Radius.interval 1 (k - v) ↔
+                    r ∈ Rake.Radius.interval 0 k ∧ r ≠ 0 ∧ ¬r ∈ Rake.Radius.interval (k - v) k
+'Rake.Radius.borrow_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.borrow_two : ∀ {k n d E : Nat},
+  0 < n →
+    1 ≤ E →
+      n * (2 * k + 2) + d + E ≤ k * k →
+        0 < Rake.Radius.K k n ∧
+          Rake.Radius.Fits 1 k n (Rake.Radius.K k n) ∧
+            (Rake.Radius.K k n = 1 ∧ d = 0 ∧ 4 * (k - n) = 2 * k + 2 ∨ 2 ≤ Rake.Radius.K k n ∧ 2 * k + 3 ≤ 4 * (k - n))
+'Rake.Radius.borrow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.borrow_many : ∀ {k n N v E : Nat},
+  0 < n →
+    3 ≤ v →
+      v / 2 ≤ E →
+        n * (2 * k + v) ≤ N →
+          N + E ≤ k * k →
+            Rake.Radius.j k n (2 * k + v) = Min.min (Rake.Radius.K k n) ((v - 1) / 2) ∧
+              Rake.Radius.ReducedQ k n (2 * k + v) N
+'Rake.Radius.borrow_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.ones : (Nat → Nat) → Nat → Nat
+'Rake.Radius.ones' does not depend on any axioms
+Rake.Radius.nonadjacent : ∀ (e : Nat → Nat) (v : Nat),
+  (∀ (i : Nat), i + 1 < v → 1 ≤ e i + e (i + 1)) → v / 2 ≤ Rake.Radius.ones e v
+'Rake.Radius.nonadjacent' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.all_short : ∀ {n i : Nat} {e : Nat → Nat}, Rake.Radius.ones e n = 0 → i < n → e i = 0
+'Rake.Radius.all_short' depends on axioms: [propext, Quot.sound]
+Rake.Radius.teeth : Nat → (Nat → Nat) → Nat → Nat
+'Rake.Radius.teeth' does not depend on any axioms
+Rake.Radius.teeth_count : ∀ (m n : Nat) (e : Nat → Nat), Rake.Radius.teeth m e n = n * m + Rake.Radius.ones e n
+'Rake.Radius.teeth_count' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.actual_trim : ∀ {k m : Nat},
+  2 * k < m →
+    ∀ (n X : Nat) (e : Nat → Nat),
+      Rake.Radius.teeth m e n + X = Rake.Radius.teeth (m - Rake.Radius.L k n m) e n + X + n * Rake.Radius.L k n m
+'Rake.Radius.actual_trim' depends on axioms: [propext, Quot.sound]
+Rake.Radius.teeth_split : ∀ (v m n : Nat) (e : Nat → Nat),
+  Rake.Radius.teeth m e (v + n) = Rake.Radius.teeth m e v + Rake.Radius.teeth m (fun i => e (v + i)) n
+'Rake.Radius.teeth_split' depends on axioms: [propext]
+@Rake.Radius.borrow_prefix : ∀ {k n : Nat} (e : Nat → Nat) {v : Nat},
+  2 ≤ v →
+    v ≤ k →
+      (∀ (i : Nat), i + 1 < v → 1 ≤ e i + e (i + 1)) →
+        Rake.Radius.teeth (2 * k - v) e (v + n) ≤ k * k →
+          1 ≤ k - v ∧
+            v / 2 ≤ Rake.Radius.ones e v ∧
+              Rake.Radius.teeth (2 * (k - v) + v) (fun i => e (v + i)) n + Rake.Radius.ones e v ≤ (k - v) * (k - v)
+'Rake.Radius.borrow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.borrow_two_each : ∀ {k n i : Nat} {e : Nat → Nat} {E : Nat},
+  0 < n →
+    1 ≤ E →
+      Rake.Radius.teeth (2 * k + 2) e n + E ≤ k * k →
+        i < n →
+          e i ≤ 1 →
+            2 * k + 2 + e i ≤
+              Rake.Radius.cap (Rake.Radius.lo (Rake.Radius.K k n) i) + Rake.Radius.cap (Rake.Radius.hi k i)
+'Rake.Radius.borrow_two_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.q_base : ∀ {k N : Nat}, k ≤ 1 → N ≤ k * (k - 1) → N = 0
+'Rake.Radius.q_base' depends on axioms: [propext, Quot.sound]
+@Rake.Radius.q_capacity : ∀ {k N : Nat}, 1 ≤ k → N ≤ k * (k - 1) → N ≤ Rake.Radius.cost (Rake.Radius.interval 1 k)
+'Rake.Radius.q_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.q_room : ∀ {k n m : Nat}, 1 ≤ k → 2 * k - 1 ≤ m → n * m ≤ k * (k - 1) → 2 * n < k
+'Rake.Radius.q_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.q_pairs : ∀ {k n m : Nat},
+  2 ≤ k →
+    2 * k - 1 ≤ m →
+      m ≤ 2 * k + 2 → n * m ≤ k * (k - 1) → Rake.Radius.Fits 1 k n (Rake.Radius.K k n) ∧ m + 1 ≤ 4 * (k - n)
+'Rake.Radius.q_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.q_charge : ∀ {k t : Nat}, t < k → (k - t) * (k - t - 1) + t * (2 * k - t - 1) = k * (k - 1)
+'Rake.Radius.q_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.q_middle : ∀ {k t m N : Nat},
+  k ≤ m →
+    m ≤ 2 * k - 2 →
+      2 ≤ k →
+        t = 2 * k - m - 1 →
+          N ≤ k * (k - 1) →
+            1 ≤ t ∧ t < k ∧ 1 ≤ k - t ∧ k - t < k ∧ m + 1 = 2 * k - t ∧ N - t * m ≤ (k - t) * (k - t - 1)
+'Rake.Radius.q_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.q_single : ∀ {k N H : Nat}, 2 ≤ k → N ≤ k * (k - 1) → 2 * k - 2 ≤ H → N - H ≤ (k - 1) * (k - 2)
+'Rake.Radius.q_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.q_prefix_size : ∀ {k m H x : Nat},
+  H < 2 * k - 2 → x ≤ m + 1 → H + x ≤ 2 * k + m - 2 ∧ H + x - (m - 1) ≤ 2 * k - 1
+'Rake.Radius.q_prefix_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.q_two : ∀ {k n m e₀ e₁ : Nat},
+  m ≤ k - 1 →
+    e₀ ≤ 1 →
+      e₁ ≤ 1 →
+        2 ≤ k →
+          2 * k - 1 < m + e₀ + (m + e₁) →
+            n * m + e₀ + e₁ ≤ k * (k - 1) →
+              m = k - 1 ∧ e₀ = 1 ∧ e₁ = 1 ∧ n ≤ k - 1 ∧ (k - 1) * (k + 1) = Rake.Radius.cost (Rake.Radius.interval 1 k)
+'Rake.Radius.q_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.borrowed : ∀ {k n : Nat} (e : Nat → Nat) {v : Nat},
+  2 ≤ v →
+    v ≤ k →
+      (∀ (i : Nat), i + 1 < v → 1 ≤ e i + e (i + 1)) →
+        (∀ (i : Nat), i < v + n → e i ≤ 1) →
+          Rake.Radius.teeth (2 * k - v) e (v + n) ≤ k * k →
+            have h := k - v;
+            have f := fun i => e (v + i);
+            have M := Rake.Radius.teeth (2 * h + v) f n;
+            1 ≤ h ∧
+              M + Rake.Radius.ones e v ≤ h * h ∧
+                (n = 0 ∨
+                  (v = 2 ∧
+                      Rake.Radius.Fits 1 h n (Rake.Radius.K h n) ∧
+                        ∀ (i : Nat),
+                          i < n →
+                            2 * h + v + f i ≤
+                              Rake.Radius.cap (Rake.Radius.lo (Rake.Radius.K h n) i) +
+                                Rake.Radius.cap (Rake.Radius.hi h i)) ∨
+                    3 ≤ v ∧ Rake.Radius.ReducedQ h n (2 * h + v) M)
+'Rake.Radius.borrowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Radius.slice : ∀ {base d r : Nat},
+  base < d → d ≤ base + Rake.Radius.cap r → d ≤ base + r + 1 + r ∧ base + r + 1 ≤ d + r
+'Rake.Radius.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Radius.dist : Nat → Nat → Nat
+'Rake.Radius.dist' does not depend on any axioms
+@Rake.Radius.trim_centers : ∀ {k n z i m e : Nat},
+  Rake.Radius.Fits z k n (Rake.Radius.j k n m) →
+    2 * k < m →
+      i < n →
+        have a := Rake.Radius.lo (Rake.Radius.j k n m) i;
+        have b := Rake.Radius.hi k i;
+        have H := m + e - 1;
+        have B := m - Rake.Radius.L k n m + e - 1;
+        ∃ ca cb,
+          B < ca ∧
+            ca ≤ H ∧
+              B < cb ∧
+                cb ≤ H ∧
+                  (∀ (d : Nat), B < d → d ≤ H → Rake.Radius.dist d ca ≤ a ∨ Rake.Radius.dist d cb ≤ b) ∧
+                    ca + a = H ∧ cb + b = B + Rake.Radius.cap b ∧ cb + b + 1 = ca - a
+'Rake.Radius.trim_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Strip.plan_perm : ∀ {l rs ss : List Nat}, rs.Perm ss → Rake.Strip.Plan l ss → Rake.Strip.Plan l rs
+'Rake.Strip.plan_perm' depends on axioms: [propext]
+@Rake.Strip.normal_case : ∀ {l rs : List Nat},
+  l ≠ [] →
+    Rake.Strip.Small l →
+      Rake.Strip.Norm l →
+        rs.Nodup → Rake.Strip.mass l ≤ Rake.Radius.cost rs → Rake.Strip.Step rs.length → Rake.Strip.Plan l rs
+'Rake.Strip.normal_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Strip.all_strips : Rake.Strip.Universal
+'Rake.Strip.all_strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Strip.height_two : Rake.Trim.ShortRule
+'Rake.Strip.height_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Slide.acc : (Nat → Nat) → Nat → Nat
+'Rake.Slide.acc' does not depend on any axioms
+@Rake.Slide.acc_mono : ∀ {f g : Nat → Nat} {n : Nat},
+  (∀ (i : Nat), i < n → f i ≤ g i) → Rake.Slide.acc f n ≤ Rake.Slide.acc g n
+'Rake.Slide.acc_mono' depends on axioms: [propext, Quot.sound]
+Rake.Slide.Layout : Type
+'Rake.Slide.Layout' does not depend on any axioms
+Rake.Slide.Layout.Hit : Rake.Slide.Layout → (Nat → Nat) → Nat → Nat → Prop
+'Rake.Slide.Layout.Hit' does not depend on any axioms
+Rake.Slide.Layout.Fill : Rake.Slide.Layout → Nat → Nat → Prop
+'Rake.Slide.Layout.Fill' does not depend on any axioms
+Rake.Slide.Layout.holes : ∀ (D : Rake.Slide.Layout) {i u : Nat},
+  i ≤ D.n →
+    u ≤ D.P →
+      (i < D.n → u ≤ D.a i) →
+        ∃ l,
+          l.length + i = D.n + 1 ∧
+            Rake.Forest.total l + Rake.Slide.acc D.w D.n + u = D.P + Rake.Slide.acc D.w i ∧
+              ∀ (x : Nat), u ≤ x → x < D.P → D.Hit (fun x => 0) i x ∨ Rake.Forest.Has l x
+'Rake.Slide.Layout.holes' depends on axioms: [propext, Quot.sound]
+Rake.Slide.Layout.forest_fill : ∀ (D : Rake.Slide.Layout) {p B : Nat},
+  D.P + D.n * D.n ≤ Rake.Slide.acc D.w D.n + p * p → D.Fill p B
+'Rake.Slide.Layout.forest_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Slide.Layout.pay : Nat → Nat → Nat
+'Rake.Slide.Layout.pay' does not depend on any axioms
+Rake.Slide.Layout.slide_aux : ∀ (D : Rake.Slide.Layout) {p B i u : Nat},
+  i ≤ D.n →
+    (i < D.n → u ≤ D.a i + B) →
+      D.P + Rake.Slide.acc D.w i ≤ u + Rake.Slide.acc D.w D.n + Rake.Slide.acc (Rake.Slide.Layout.pay B) p →
+        ∃ shift z,
+          (∀ (j : Nat), i ≤ j → j < D.n → shift j ≤ B) ∧
+            ∀ (x : Nat), u ≤ x → x < D.P → D.Hit shift i x ∨ ∃ r, r < p ∧ Rake.gap (z r) x ≤ r
+'Rake.Slide.Layout.slide_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Slide.Layout.slide : ∀ (D : Rake.Slide.Layout) {p B : Nat},
+  D.P ≤ Rake.Slide.acc D.w D.n + Rake.Slide.acc (Rake.Slide.Layout.pay B) p → D.Fill p B
+'Rake.Slide.Layout.slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Strip.V : List Nat → Rake.Point → Prop
+'Rake.Strip.V' does not depend on any axioms
+Rake.Strip.Small : List Nat → Prop
+'Rake.Strip.Small' does not depend on any axioms
+Rake.Strip.Norm : List Nat → Prop
+'Rake.Strip.Norm' does not depend on any axioms
+Rake.Strip.mass : List Nat → Nat
+'Rake.Strip.mass' does not depend on any axioms
+Rake.Strip.Plan : List Nat → List Nat → Prop
+'Rake.Strip.Plan' does not depend on any axioms
+Rake.Strip.Universal : Prop
+'Rake.Strip.Universal' does not depend on any axioms
+Rake.PartialCovers : Rake.Tree → (Nat → Prop) → Prop
+'Rake.PartialCovers' does not depend on any axioms
+Rake.partial_iff_covers : ∀ (T : Rake.Tree) (k : Nat),
+  (Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 0 k) ↔ Rake.Covers T k
+'Rake.partial_iff_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Trim.cut : Rake.Tree → Nat → Rake.Tree
+'Rake.Trim.cut' does not depend on any axioms
+Rake.Trim.left : Rake.Tree → Nat → Nat
+'Rake.Trim.left' does not depend on any axioms
+Rake.Trim.rest : Rake.Tree → Nat → Nat → List Nat
+'Rake.Trim.rest' does not depend on any axioms
+@Rake.Trim.cut_legal : ∀ {T : Rake.Tree} {k : Nat}, T.legal → 2 * k < T.m → (Rake.Trim.cut T k).legal
+'Rake.Trim.cut_legal' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.cut_height : ∀ {T : Rake.Tree} {k : Nat},
+  2 * k < T.m → ∀ (i : Fin T.n), (Rake.Trim.cut T k).height i + Rake.Radius.L k T.n T.m = T.height i
+'Rake.Trim.cut_height' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.cut_order : ∀ {T : Rake.Tree} {k : Nat},
+  2 * k < T.m → (Rake.Trim.cut T k).order + T.n * Rake.Radius.L k T.n T.m = T.order
+'Rake.Trim.cut_order' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.cut_subset : ∀ {T : Rake.Tree} {k : Nat},
+  2 * k < T.m → ∀ {p : Rake.Point}, (Rake.Trim.cut T k).vertex p → T.vertex p
+'Rake.Trim.cut_subset' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.outside : ∀ {T : Rake.Tree} {k : Nat} {p : Rake.Point},
+  T.vertex p →
+    ¬(Rake.Trim.cut T k).vertex p → ∃ i, p.fst = T.gate i ∧ (Rake.Trim.cut T k).height i < p.snd ∧ p.snd ≤ T.height i
+'Rake.Trim.outside' does not depend on any axioms
+Rake.Trim.Pair : (T : Rake.Tree) → Nat → Nat → Fin T.n → Nat → Prop
+'Rake.Trim.Pair' does not depend on any axioms
+@Rake.Trim.pair_unique : ∀ {T : Rake.Tree} {k z s : Nat},
+  Rake.Radius.Fits z k T.n s → ∀ {i t : Fin T.n} {r : Nat}, Rake.Trim.Pair T k s i r → Rake.Trim.Pair T k s t r → i = t
+'Rake.Trim.pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.pair_in : ∀ {T : Rake.Tree} {k z s : Nat},
+  Rake.Radius.Fits z k T.n s → ∀ {i : Fin T.n} {r : Nat}, Rake.Trim.Pair T k s i r → r ∈ Rake.Radius.interval z k
+'Rake.Trim.pair_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.rest_iff : ∀ {T : Rake.Tree} {k z : Nat},
+  Rake.Radius.Fits z k T.n (Rake.Trim.left T k) →
+    ∀ {r : Nat},
+      r ∈ Rake.Trim.rest T z k ↔ r ∈ Rake.Radius.interval z k ∧ ¬∃ i, Rake.Trim.Pair T k (Rake.Trim.left T k) i r
+'Rake.Trim.rest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.tooth_pair : ∀ {T : Rake.Tree} {k z : Nat},
+  Rake.Radius.Fits z k T.n (Rake.Trim.left T k) →
+    2 * k < T.m →
+      ∀ (i : Fin T.n),
+        ∃ f,
+          (∀ (r : Nat), Rake.Trim.Pair T k (Rake.Trim.left T k) i r → T.vertex (f r)) ∧
+            ∀ (d : Nat),
+              (Rake.Trim.cut T k).height i < d →
+                d ≤ T.height i → ∃ r, Rake.Trim.Pair T k (Rake.Trim.left T k) i r ∧ Rake.dist (f r) (T.gate i, d) ≤ r
+'Rake.Trim.tooth_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.lift : ∀ {T : Rake.Tree} {k z : Nat},
+  Rake.Radius.Fits z k T.n (Rake.Trim.left T k) →
+    2 * k < T.m →
+      (Rake.PartialCovers (Rake.Trim.cut T k) fun r => r ∈ Rake.Trim.rest T z k) →
+        Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval z k
+'Rake.Trim.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Trim.ShortRule : Prop
+'Rake.Trim.ShortRule' does not depend on any axioms
+Rake.Trim.P : Nat → Prop
+'Rake.Trim.P' does not depend on any axioms
+Rake.Trim.Q : Nat → Prop
+'Rake.Trim.Q' does not depend on any axioms
+Rake.Trim.order_lower : ∀ (T : Rake.Tree), T.n * T.m ≤ T.order
+'Rake.Trim.order_lower' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.cut_sub : ∀ {T : Rake.Tree} {k : Nat},
+  2 * k < T.m → (Rake.Trim.cut T k).order = T.order - T.n * Rake.Radius.L k T.n T.m
+'Rake.Trim.cut_sub' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.lift_hole : ∀ {T : Rake.Tree} {k z : Nat},
+  Rake.Trim.ShortRule →
+    T.legal →
+      Rake.Radius.Fits z k T.n (Rake.Trim.left T k) →
+        2 * k < T.m →
+          Rake.Trim.left T k < Rake.Radius.K k T.n →
+            T.order + z * z ≤ k * k → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval z k
+'Rake.Trim.lift_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.lift_initial : ∀ {T : Rake.Tree} {k z : Nat},
+  Rake.Radius.Fits z k T.n (Rake.Trim.left T k) →
+    2 * k < T.m →
+      Rake.Trim.left T k = Rake.Radius.K k T.n →
+        (Rake.PartialCovers (Rake.Trim.cut T k) fun r => r ∈ Rake.Radius.interval z (Rake.Radius.K k T.n)) →
+          Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval z k
+'Rake.Trim.lift_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.long_P : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Trim.ShortRule → (∀ (t : Nat), t < k → Rake.Trim.P t) → T.legal → 2 * k < T.m → T.order ≤ k * k → Rake.Covers T k
+'Rake.Trim.long_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.reduced_Q : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Trim.ShortRule →
+    (∀ (t : Nat), t < k → Rake.Trim.Q t) →
+      T.legal →
+        T.c = 0 →
+          2 * k < T.m →
+            Rake.Radius.ReducedQ k T.n T.m T.order → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Trim.reduced_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.long_Q : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Trim.ShortRule →
+    (∀ (t : Nat), t < k → Rake.Trim.Q t) →
+      T.legal →
+        T.c = 0 → 2 * k + 2 < T.m → T.order ≤ k * (k - 1) → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Trim.long_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.after_loan_many : ∀ {T : Rake.Tree} {k v E : Nat},
+  Rake.Trim.ShortRule →
+    (∀ (t : Nat), t < k → Rake.Trim.Q t) →
+      T.legal →
+        T.c = 0 →
+          3 ≤ v →
+            v / 2 ≤ E →
+              T.m = 2 * k + v → T.order + E ≤ k * k → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Trim.after_loan_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.no_gap : ∀ {T : Rake.Tree},
+  T.legal → T.c = 0 → ∀ {p : Rake.Point}, T.vertex p → ∃ i, p.fst = T.gate i ∧ p.snd ≤ T.height i
+'Rake.Trim.no_gap' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.full_pair : ∀ {T : Rake.Tree} {k z s : Nat},
+  Rake.Radius.Fits z k T.n s →
+    ∀ (i : Fin T.n),
+      T.height i + 1 ≤ Rake.Radius.cap (Rake.Radius.lo s ↑i) + Rake.Radius.cap (Rake.Radius.hi k ↑i) →
+        ∃ f,
+          (∀ (r : Nat), Rake.Trim.Pair T k s i r → T.vertex (f r)) ∧
+            ∀ (d : Nat), d ≤ T.height i → ∃ r, Rake.Trim.Pair T k s i r ∧ Rake.dist (f r) (T.gate i, d) ≤ r
+'Rake.Trim.full_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.whole : ∀ {T : Rake.Tree} {k z s : Nat},
+  T.legal →
+    T.c = 0 →
+      Rake.Radius.Fits z k T.n s →
+        (∀ (i : Fin T.n),
+            T.height i + 1 ≤ Rake.Radius.cap (Rake.Radius.lo s ↑i) + Rake.Radius.cap (Rake.Radius.hi k ↑i)) →
+          Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval z k
+'Rake.Trim.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Trim.eps_le : ∀ (T : Rake.Tree) (i : Fin T.n), (T.eps i).toNat ≤ (List.ofFn fun j => (T.eps j).toNat).sum
+'Rake.Trim.eps_le' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.after_loan_two : ∀ {T : Rake.Tree} {k E : Nat},
+  T.legal →
+    T.c = 0 → 1 ≤ E → T.m = 2 * k + 2 → T.order + E ≤ k * k → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Trim.after_loan_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.near_Q : ∀ {T : Rake.Tree} {k : Nat},
+  T.legal →
+    T.c = 0 →
+      2 ≤ k →
+        2 * k - 1 ≤ T.m →
+          T.m ≤ 2 * k + 2 → T.order ≤ k * (k - 1) → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Trim.near_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.order_pos : ∀ {T : Rake.Tree}, T.legal → 0 < T.order
+'Rake.Trim.order_pos' depends on axioms: [propext, Quot.sound]
+@Rake.Trim.short_Q : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Trim.ShortRule →
+    T.legal → T.m ≤ 2 → T.order ≤ k * (k - 1) → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Trim.short_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Trim.LowerQRule : Prop
+'Rake.Trim.LowerQRule' does not depend on any axioms
+Rake.Trim.all_Q : Rake.Trim.ShortRule → Rake.Trim.LowerQRule → ∀ (k : Nat), Rake.Trim.Q k
+'Rake.Trim.all_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.after_loan : ∀ {T : Rake.Tree} {k v E : Nat},
+  Rake.Trim.ShortRule →
+    (∀ (t : Nat), t < k → Rake.Trim.Q t) →
+      T.legal →
+        T.c = 0 →
+          2 ≤ v →
+            v / 2 ≤ E →
+              T.m = 2 * k + v → T.order + E ≤ k * k → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Trim.after_loan' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Trim.short_P : ∀ {T : Rake.Tree} {k : Nat},
+  Rake.Trim.ShortRule → T.legal → T.m ≤ 2 → T.order ≤ k * k → Rake.Covers T k
+'Rake.Trim.short_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Trim.MiddlePRule : Prop
+'Rake.Trim.MiddlePRule' does not depend on any axioms
+Rake.Trim.all_P : Rake.Trim.ShortRule → Rake.Trim.MiddlePRule → ∀ (k : Nat), Rake.Trim.P k
+'Rake.Trim.all_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Trim.target_of_rules : Rake.Trim.ShortRule → Rake.Trim.MiddlePRule → Rake.Target
+'Rake.Trim.target_of_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Uniform.Band : Rake.Tree → Nat → Nat → Nat → Nat → Prop
+'Rake.Uniform.Band' does not depend on any axioms
+@Rake.Uniform.project : ∀ {T : Rake.Tree},
+  T.legal → ∀ (q : Rake.Point), ∃ z, T.vertex z ∧ ∀ (p : Rake.Point), T.vertex p → Rake.dist z p ≤ Rake.dist q p
+'Rake.Uniform.project' depends on axioms: [propext, Quot.sound]
+@Rake.Uniform.Band.transfer : ∀ {T U : Rake.Tree} {x y lo hi : Nat},
+  Rake.Uniform.Band U lo hi x y →
+    T.legal → (∀ (p : Rake.Point), T.vertex p → x ≤ p.fst → p.fst < y → U.vertex p) → Rake.Uniform.Band T lo hi x y
+'Rake.Uniform.Band.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Uniform.Band.pair : ∀ {T : Rake.Tree} {x y z lo hi : Nat},
+  Rake.Uniform.Band T (lo + 1) hi y z →
+    lo < hi → Rake.Pair.Embed.Two T lo hi (Rake.Pair.Embed.Slice T x (y - 1)) → Rake.Uniform.Band T lo (hi + 1) x z
+'Rake.Uniform.Band.pair' depends on axioms: [propext, Quot.sound]
+@Rake.Uniform.Band.single : ∀ {T : Rake.Tree} {x y lo : Nat},
+  Rake.Pair.Embed.One T lo (Rake.Pair.Embed.Slice T x (y - 1)) → Rake.Uniform.Band T lo (lo + 1) x y
+'Rake.Uniform.Band.single' depends on axioms: [propext, Quot.sound]
+@Rake.Uniform.left_eq : ∀ {T : Rake.Tree} (i : Fin T.n), T.gate i - T.a = ↑i * (T.c + 1)
+'Rake.Uniform.left_eq' depends on axioms: [propext]
+@Rake.Uniform.right_eq : ∀ {T : Rake.Tree},
+  T.a ≤ T.c → ∀ (i : Fin T.n), T.gate i + (T.c - T.a) = (↑i + 1) * (T.c + 1) - 1
+'Rake.Uniform.right_eq' depends on axioms: [propext, Quot.sound]
+@Rake.Uniform.inside : ∀ {T : Rake.Tree},
+  T.a ≤ T.c → T.n * (T.c + 1) ≤ T.spine → ∀ (i : Fin T.n), T.gate i + (T.c - T.a) < T.spine
+'Rake.Uniform.inside' depends on axioms: [propext, Quot.sound]
+@Rake.Uniform.exact_band : ∀ {T : Rake.Tree} {k t s x : Nat},
+  T.a ≤ T.c →
+    T.n * (T.c + 1) ≤ T.spine →
+      (∀ (i : Fin T.n), T.height i + 1 = x) →
+        s + t ≤ T.n → t ≤ k → x + T.c = 2 * k - t → Rake.Uniform.Band T (k - t) k (s * (T.c + 1)) ((s + t) * (T.c + 1))
+'Rake.Uniform.exact_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Uniform.pad : Rake.Tree → Nat → Nat → Rake.Tree
+'Rake.Uniform.pad' does not depend on any axioms
+@Rake.Uniform.pad_spine : ∀ {T : Rake.Tree}, T.a ≤ T.c → ∀ (n x : Nat), n * (T.c + 1) ≤ (Rake.Uniform.pad T n x).spine
+'Rake.Uniform.pad_spine' depends on axioms: [propext, Quot.sound]
+@Rake.Uniform.gate_range : ∀ {T : Rake.Tree} {t s : Nat} {i : Fin T.n},
+  T.a ≤ T.c → s * (T.c + 1) ≤ T.gate i → T.gate i < (s + t) * (T.c + 1) → s ≤ ↑i ∧ ↑i < s + t
+'Rake.Uniform.gate_range' depends on axioms: [propext, Quot.sound]
+Rake.Uniform.band : ∀ (T : Rake.Tree),
+  T.legal →
+    ∀ {s t k x : Nat},
+      t ≤ k →
+        1 ≤ x →
+          x + T.c = 2 * k - t →
+            (∀ (i : Fin T.n), s ≤ ↑i → ↑i < s + t → T.height i + 1 ≤ x) →
+              Rake.Uniform.Band T (k - t) k (s * (T.c + 1)) ((s + t) * (T.c + 1))
+'Rake.Uniform.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Uniform.prefixBand : ∀ (T : Rake.Tree),
+  T.legal →
+    ∀ {k t x : Nat},
+      t ≤ k →
+        1 ≤ x →
+          x + T.c = 2 * k - t →
+            (∀ (i : Fin T.n), ↑i < t → T.height i + 1 ≤ x) → Rake.Uniform.Band T (k - t) k 0 (t * (T.c + 1))
+'Rake.Uniform.prefixBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Uniform.Band.finish : ∀ {T : Rake.Tree} {y z lo hi : Nat},
+  Rake.Uniform.Band T lo hi 0 y →
+    T.legal → T.spine ≤ y → z ≤ lo → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval z hi
+'Rake.Uniform.Band.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Uniform.reaches : ∀ {T : Rake.Tree} {t : Nat},
+  T.legal → T.n < t ∨ T.n = t ∧ T.b ≤ T.c - T.a → T.spine ≤ t * (T.c + 1)
+'Rake.Uniform.reaches' depends on axioms: [propext, Quot.sound]
+Rake.Uniform.complete : ∀ (T : Rake.Tree),
+  T.legal →
+    ∀ {k t x z : Nat},
+      t ≤ k →
+        1 ≤ x →
+          x + T.c = 2 * k - t →
+            (∀ (i : Fin T.n), ↑i < t → T.height i + 1 ≤ x) →
+              T.n < t ∨ T.n = t ∧ T.b ≤ T.c - T.a →
+                z ≤ k - t → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval z k
+'Rake.Uniform.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Uniform.height_le : ∀ {T : Rake.Tree}, T.legal → ∀ (i : Fin T.n), T.height i + 1 ≤ T.m + 1
+'Rake.Uniform.height_le' depends on axioms: [propext, Quot.sound]
+@Rake.Uniform.q_middle : ∀ {T : Rake.Tree} {k : Nat},
+  T.legal →
+    T.c = 0 →
+      2 ≤ k →
+        k ≤ T.m →
+          T.m ≤ 2 * k - 2 →
+            T.order ≤ k * (k - 1) →
+              have t := 2 * k - T.m - 1;
+              1 ≤ t ∧
+                t < k ∧
+                  1 ≤ k - t ∧
+                    k - t < k ∧
+                      Rake.Uniform.Band T (k - t) k 0 t ∧
+                        T.order - t * T.m ≤ (k - t) * (k - t - 1) ∧
+                          (T.n ≤ t → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k)
+'Rake.Uniform.q_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Uniform.q_low : ∀ {T : Rake.Tree} {k : Nat},
+  T.legal → T.c = 0 → 2 ≤ k → T.m ≤ k → T.n ≤ k - 1 → Rake.PartialCovers T fun r => r ∈ Rake.Radius.interval 1 k
+'Rake.Uniform.q_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Wide.L : Nat → Nat → Nat → Nat
+'Rake.Wide.L' does not depend on any axioms
+Rake.Wide.H : Nat → Nat → Nat
+'Rake.Wide.H' does not depend on any axioms
+Rake.Wide.M : Nat → Nat → Nat
+'Rake.Wide.M' does not depend on any axioms
+Rake.Wide.D : Nat → Nat → Nat
+'Rake.Wide.D' does not depend on any axioms
+Rake.Wide.cut : Rake.Tree → Nat → Nat
+'Rake.Wide.cut' does not depend on any axioms
+Rake.Wide.cnt : Rake.Tree → Nat → Nat
+'Rake.Wide.cnt' does not depend on any axioms
+Rake.Wide.slot : Nat → Nat → Nat → Nat
+'Rake.Wide.slot' does not depend on any axioms
+Rake.Wide.Bad : Rake.Tree → Nat → Nat → Prop
+'Rake.Wide.Bad' does not depend on any axioms
+Rake.Wide.Data : Rake.Tree → Nat → Nat → Prop
+'Rake.Wide.Data' does not depend on any axioms
+Rake.Wide.Choice : Rake.Tree → Nat → Nat → Prop
+'Rake.Wide.Choice' does not depend on any axioms
+@Rake.Wide.choose : ∀ {T : Rake.Tree} {k v : Nat}, Rake.Wide.Data T k v → ∃ e, Rake.Wide.Choice T v e
+'Rake.Wide.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.safe_slot : ∀ {v j e : Nat}, j < v / 2 - 1 → Rake.Wide.slot v e j < v / 2 ∧ Rake.Wide.slot v e j ≠ e
+'Rake.Wide.safe_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.slot_inj : ∀ {v j e i : Nat}, i < j → j < v / 2 - 1 → Rake.Wide.slot v e i ≠ Rake.Wide.slot v e j
+'Rake.Wide.slot_inj' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.radii : ∀ {T : Rake.Tree} {k v j : Nat},
+  Rake.Wide.Data T k v → j < v / 2 → Rake.Pair.Radii (T.m + T.c) (Rake.Wide.D v j) (Rake.Wide.L k v j) (Rake.Wide.H k j)
+'Rake.Wide.radii' depends on axioms: [propext, Quot.sound]
+Rake.Wide.Free : Nat → Nat → Nat → Nat → Nat → Prop
+'Rake.Wide.Free' does not depend on any axioms
+@Rake.Wide.pair_free : ∀ {T : Rake.Tree} {k v j e i : Nat},
+  Rake.Wide.Data T k v →
+    j ≤ v / 2 - 1 →
+      i < v / 2 →
+        (∀ (l : Nat), l < j → Rake.Wide.slot v e l ≠ i) →
+          Rake.Wide.Free k v e j (Rake.Wide.L k v i) ∧ Rake.Wide.Free k v e j (Rake.Wide.H k i)
+'Rake.Wide.pair_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.mid_free : ∀ {T : Rake.Tree} {k v e : Nat},
+  Rake.Wide.Data T k v → v % 2 = 1 → Rake.Wide.Free k v e (v / 2 - 1) (Rake.Wide.M k v)
+'Rake.Wide.mid_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Wide.Plan : Rake.Tree → (Nat → Prop) → Nat → Nat → Prop
+'Rake.Wide.Plan' does not depend on any axioms
+Rake.Wide.Duo : Rake.Tree → Nat → Nat → Nat → Nat → Prop
+'Rake.Wide.Duo' does not depend on any axioms
+Rake.Wide.Solo : Rake.Tree → Nat → Nat → Nat → Prop
+'Rake.Wide.Solo' does not depend on any axioms
+@Rake.Wide.combine : ∀ {T : Rake.Tree} {x y r R : Nat} {S A : Nat → Prop} {a b : Nat},
+  Rake.Wide.Duo T r R a b →
+    Rake.Wide.Plan T A x y →
+      r < R →
+        S r →
+          S R →
+            (∀ (t : Nat), A t → S t ∧ t ≠ r ∧ t ≠ R) →
+              ∀ {p q : Nat}, (∀ (u : Nat), p ≤ u → u < q → a ≤ u ∧ u < b ∨ x ≤ u ∧ u < y) → Rake.Wide.Plan T S p q
+'Rake.Wide.combine' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.plan_one : ∀ {T : Rake.Tree} {x y r : Nat}, Rake.Wide.Solo T r x y → Rake.Wide.Plan T (fun x => x = r) x y
+'Rake.Wide.plan_one' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.room : ∀ {T : Rake.Tree} {k v w : Nat},
+  Rake.Wide.Data T k v → ∀ (i : Fin T.n), w ≤ T.c → T.gate i + w < T.spine
+'Rake.Wide.room' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.height : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Wide.Data T k v → ∀ (i : Fin T.n), 0 < T.height i ∧ T.height i ≤ T.m ∧ T.height i + 1 = T.m + (T.eps i).toNat
+'Rake.Wide.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.pair_at : ∀ {T : Rake.Tree} {k v s r R w : Nat},
+  Rake.Wide.Data T k v →
+    ∀ (hs : s + 2 ≤ T.n),
+      w ≤ T.c →
+        Rake.Pair.Block (T.height ⟨s, ⋯⟩) T.a T.c (T.height ⟨s + 1, ⋯⟩) w r R →
+          Rake.Wide.Duo T r R (Rake.Wide.cut T s) (Rake.Join.off T (s + 2) w)
+'Rake.Wide.pair_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.one_at : ∀ {T : Rake.Tree} {k v s r w : Nat},
+  Rake.Wide.Data T k v →
+    ∀ (hs : s + 1 ≤ T.n),
+      w ≤ T.c →
+        ∀ {u : Nat},
+          u ≤ T.a →
+            Rake.Pair.Gate (T.height ⟨s, ⋯⟩) (T.a - u) w r →
+              Rake.Wide.Solo T r (Rake.Wide.cut T s + u) (Rake.Join.off T (s + 1) w)
+'Rake.Wide.one_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.eq_cut : ∀ {T : Rake.Tree} {k v s : Nat},
+  Rake.Wide.Data T k v → 1 ≤ s → Rake.Join.off T s (T.c - T.a) = Rake.Wide.cut T s
+'Rake.Wide.eq_cut' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.ordinary : ∀ {T : Rake.Tree} {k v j e : Nat},
+  Rake.Wide.Data T k v →
+    Rake.Wide.Choice T v e →
+      j < v / 2 - 1 →
+        Rake.Wide.Duo T (Rake.Wide.L k v (Rake.Wide.slot v e j)) (Rake.Wide.H k (Rake.Wide.slot v e j))
+          (Rake.Wide.cut T (2 * j)) (Rake.Wide.cut T (2 * (j + 1)))
+'Rake.Wide.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.chain : ∀ {T : Rake.Tree} {k v e y j : Nat},
+  Rake.Wide.Data T k v →
+    Rake.Wide.Choice T v e →
+      j ≤ v / 2 - 1 →
+        Rake.Wide.Plan T (Rake.Wide.Free k v e (v / 2 - 1)) (Rake.Wide.cut T (2 * (v / 2 - 1))) y →
+          Rake.Wide.Plan T (Rake.Wide.Free k v e j) (Rake.Wide.cut T (2 * j)) y
+'Rake.Wide.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.count_last : ∀ {T : Rake.Tree} {k v s : Nat} (d : Rake.Wide.Data T k v) (hs : s + 1 = v),
+  (T.eps ⟨s, ⋯⟩).toNat ≤ Rake.Wide.cnt T v
+'Rake.Wide.count_last' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.count_pair : ∀ {T : Rake.Tree} {k v s : Nat} (d : Rake.Wide.Data T k v) (hs : s + 2 = v),
+  (T.eps ⟨s, ⋯⟩).toNat + (T.eps ⟨s + 1, ⋯⟩).toNat ≤ Rake.Wide.cnt T v
+'Rake.Wide.count_pair' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.last_pair : ∀ {T : Rake.Tree} {k v s e : Nat},
+  Rake.Wide.Data T k v →
+    Rake.Wide.Choice T v e →
+      s + 2 = v →
+        ∃ w,
+          w ≤ T.c ∧
+            T.c - T.a ≤ w + Rake.Wide.cnt T v ∧
+              Rake.Wide.Duo T (Rake.Wide.L k v e) (Rake.Wide.H k e) (Rake.Wide.cut T s) (Rake.Join.off T v w)
+'Rake.Wide.last_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.final_free : ∀ {T : Rake.Tree} {k v e : Nat},
+  Rake.Wide.Data T k v →
+    Rake.Wide.Choice T v e →
+      Rake.Wide.Free k v e (v / 2 - 1) (Rake.Wide.L k v e) ∧ Rake.Wide.Free k v e (v / 2 - 1) (Rake.Wide.H k e)
+'Rake.Wide.final_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.odd_join : ∀ {T : Rake.Tree} {k v e x y a b : Nat},
+  Rake.Wide.Data T k v →
+    Rake.Wide.Choice T v e →
+      v % 2 = 1 →
+        Rake.Wide.Duo T (Rake.Wide.L k v e) (Rake.Wide.H k e) a b →
+          Rake.Wide.Solo T (Rake.Wide.M k v) x y →
+            ∀ {u z : Nat},
+              (∀ (p : Nat), u ≤ p → p < z → a ≤ p ∧ p < b ∨ x ≤ p ∧ p < y) →
+                Rake.Wide.Plan T (Rake.Wide.Free k v e (v / 2 - 1)) u z
+'Rake.Wide.odd_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Wide.Tail : Rake.Tree → Nat → Nat → Nat → Nat → Prop
+'Rake.Wide.Tail' does not depend on any axioms
+@Rake.Wide.even_tail : ∀ {T : Rake.Tree} {k v s e : Nat},
+  Rake.Wide.Data T k v → Rake.Wide.Choice T v e → s + 2 = v → Rake.Wide.Tail T k v e s
+'Rake.Wide.even_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.mid_eq : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Wide.Data T k v → v % 2 = 1 → 2 * Rake.Wide.M k v + 1 = T.m + T.c
+'Rake.Wide.mid_eq' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.interior_tail : ∀ {T : Rake.Tree} {k v s e : Nat},
+  Rake.Wide.Data T k v → Rake.Wide.Choice T v e → v % 2 = 1 → s + 3 = v → 0 < T.a → T.a < T.c → Rake.Wide.Tail T k v e s
+'Rake.Wide.interior_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.left_tail : ∀ {T : Rake.Tree} {k v s e : Nat},
+  Rake.Wide.Data T k v → Rake.Wide.Choice T v e → v % 2 = 1 → s + 3 = v → T.a = 0 → Rake.Wide.Tail T k v e s
+'Rake.Wide.left_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.right_tail : ∀ {T : Rake.Tree} {k v s e : Nat},
+  Rake.Wide.Data T k v → Rake.Wide.Choice T v e → v % 2 = 1 → s + 3 = v → T.a = T.c → Rake.Wide.Tail T k v e s
+'Rake.Wide.right_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.allocation : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Wide.Data T k v → ∃ w, w ≤ T.c ∧ T.c - T.a ≤ w + Rake.Wide.cnt T v ∧ Rake.Join.Front T v w k v
+'Rake.Wide.allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Wide.grow : Rake.Tree → Rake.Tree
+'Rake.Wide.grow' does not depend on any axioms
+@Rake.Wide.grown : ∀ {T : Rake.Tree}, Rake.Join.Loose T → (Rake.Wide.grow T).legal
+'Rake.Wide.grown' does not depend on any axioms
+@Rake.Wide.grow_inc : ∀ {T : Rake.Tree},
+  Rake.Join.Loose T → ∀ {p : Rake.Point}, T.vertex p → (Rake.Wide.grow T).vertex p
+'Rake.Wide.grow_inc' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.project : ∀ {T : Rake.Tree},
+  Rake.Join.Loose T →
+    ∀ (q : Rake.Point), ∃ z, T.vertex z ∧ ∀ (p : Rake.Point), T.vertex p → Rake.dist z p ≤ Rake.dist q p
+'Rake.Wide.project' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.transfer : ∀ {T U : Rake.Tree} {k v w : Nat},
+  Rake.Join.Loose T →
+    Rake.Join.Front U v w k v →
+      (∀ (p : Rake.Point), Rake.Join.Block T v w p → Rake.Join.Block U v w p) → Rake.Join.Front T v w k v
+'Rake.Wide.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Wide.extend : Rake.Tree → Nat → Rake.Tree
+'Rake.Wide.extend' does not depend on any axioms
+@Rake.Wide.extend_inc : ∀ {T : Rake.Tree} {v w : Nat},
+  1 ≤ v → w ≤ T.c → ∀ (p : Rake.Point), Rake.Join.Block T v w p → Rake.Join.Block (Rake.Wide.extend T v) v w p
+'Rake.Wide.extend_inc' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.extend_cnt : ∀ {v : Nat} (T : Rake.Tree),
+  v ≤ T.n → Rake.Wide.cnt (Rake.Wide.extend T v) v = Rake.Wide.cnt T v
+'Rake.Wide.extend_cnt' depends on axioms: [propext, Quot.sound]
+Rake.Wide.front : ∀ (T : Rake.Tree) (k v : Nat),
+  Rake.Join.Loose T →
+    2 ≤ T.m →
+      2 ≤ v →
+        v ≤ k →
+          T.m + T.c = 2 * k - v →
+            T.a ≤ v - 2 → 2 ≤ T.c → ∃ w, w ≤ T.c ∧ Rake.Join.Front T v w k v ∧ Rake.Join.Pays T v w (v * (2 * k - v))
+'Rake.Wide.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Wide.cover : ∀ (T : Rake.Tree) (k v : Nat),
+  Rake.Join.Loose T →
+    ∀ (hn : 2 ≤ T.n),
+      3 ≤ T.m →
+        T.order ≤ k * k →
+          2 ≤ v →
+            v ≤ k →
+              T.m + T.c = 2 * k - v →
+                T.a + (T.eps ⟨0, ⋯⟩).toNat ≤ v - 2 → (∀ (u : Nat), u < k → Rake.Trim.P u) → 2 ≤ T.c → Rake.Covers T k
+'Rake.Wide.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.uniform_front : ∀ {T : Rake.Tree} {k s x : Nat},
+  Rake.Join.Loose T →
+    1 ≤ s →
+      s ≤ k →
+        1 ≤ x →
+          x + T.c = 2 * k - s → (∀ (i : Fin T.n), ↑i < s → T.height i + 1 ≤ x) → Rake.Join.Front T s (T.c - T.a) k s
+'Rake.Wide.uniform_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.all_long_count : ∀ {T : Rake.Tree} {s : Nat},
+  s ≤ T.n → (∀ (i : Fin T.n), ↑i < s → T.eps i = Bool.true) → Rake.Wide.cnt T s = s
+'Rake.Wide.all_long_count' depends on axioms: [propext, Quot.sound]
+@Rake.Wide.long_or_done : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Join.Loose T →
+    T.order ≤ k * k →
+      2 ≤ v →
+        v ≤ k →
+          T.m + T.c = 2 * k - v →
+            (∀ (u : Nat), u < k → Rake.Trim.P u) →
+              (T.c = 0 ∧ T.n < v ∨ v - 1 ≤ T.n ∧ ∀ (i : Fin T.n), ↑i < v - 1 → T.eps i = Bool.true) → Rake.Covers T k
+'Rake.Wide.long_or_done' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rake.Wide.short_prefix : ∀ {T : Rake.Tree} {k v : Nat},
+  Rake.Join.Loose T →
+    T.order ≤ k * k →
+      2 ≤ v →
+        v ≤ k →
+          T.m + T.c = 2 * k - v →
+            (∀ (u : Nat), u < k → Rake.Trim.P u) → (∀ (i : Fin T.n), ↑i < v → T.eps i = Bool.false) → Rake.Covers T k
+'Rake.Wide.short_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Wide.dispatch : ∀ (T : Rake.Tree) (k v : Nat),
+  Rake.Join.Loose T →
+    ∀ (hn : 2 ≤ T.n),
+      3 ≤ T.m →
+        T.order ≤ k * k →
+          2 ≤ v →
+            v ≤ k →
+              T.m + T.c = 2 * k - v →
+                T.a + (T.eps ⟨0, ⋯⟩).toNat ≤ v - 2 →
+                  (∀ (u : Nat), u < k → Rake.Trim.P u) →
+                    (T.c ≤ 1 →
+                        (T.c = 0 → v ≤ T.n) →
+                          ¬(v - 1 ≤ T.n ∧ ∀ (i : Fin T.n), ↑i < v - 1 → T.eps i = Bool.true) →
+                            (¬∀ (i : Fin T.n), ↑i < v → T.eps i = Bool.false) → Rake.Covers T k) →
+                      Rake.Covers T k
+'Rake.Wide.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.Direct.zig : Nat → Nat → Nat
+'Rake.Direct.zig' does not depend on any axioms
+@Rake.Direct.zig_lt : ∀ {n i : Nat}, i < n → Rake.Direct.zig n i < n
+'Rake.Direct.zig_lt' depends on axioms: [propext, Quot.sound]
+@Rake.Direct.zig_inj : ∀ {n i j : Nat}, i < n → j < n → Rake.Direct.zig n i = Rake.Direct.zig n j → i = j
+'Rake.Direct.zig_inj' depends on axioms: [propext, Quot.sound]
+@Rake.Direct.zig_onto : ∀ {n j : Nat}, j < n → ∃ i, Rake.Direct.zig n ↑i = j
+'Rake.Direct.zig_onto' depends on axioms: [propext, Quot.sound]
+Rake.Direct.total_zig : ∀ (n : Nat) (f : Nat → Nat),
+  (Rake.Strip.total fun i => f (Rake.Direct.zig n ↑i)) = Rake.Strip.total fun i => f ↑i
+'Rake.Direct.total_zig' depends on axioms: [propext, Quot.sound]
+Rake.Direct.acc_shift : ∀ (f : Nat → Nat) (i n : Nat),
+  Rake.Slide.acc f (i + n) = Rake.Slide.acc f i + Rake.Slide.acc (fun j => f (i + j)) n
+'Rake.Direct.acc_shift' depends on axioms: [propext]
+Rake.Direct.acc_total : ∀ (f : Nat → Nat) (n : Nat), Rake.Slide.acc f n = Rake.Strip.total fun i => f ↑i
+'Rake.Direct.acc_total' depends on axioms: [propext, Quot.sound]
+Rake.Direct.sum_zig : ∀ (n : Nat) (f : Nat → Nat),
+  Rake.Slide.acc (fun i => f (Rake.Direct.zig n i)) n = Rake.Slide.acc f n
+'Rake.Direct.sum_zig' depends on axioms: [propext, Quot.sound]
+Rake.Direct.acc_add : ∀ (f g : Nat → Nat) (n : Nat),
+  Rake.Slide.acc (fun i => f i + g i) n = Rake.Slide.acc f n + Rake.Slide.acc g n
+'Rake.Direct.acc_add' depends on axioms: [propext, Quot.sound]
+@Rake.Direct.acc_eq : ∀ {n : Nat} {f g : Nat → Nat},
+  (∀ (i : Nat), i < n → f i = g i) → Rake.Slide.acc f n = Rake.Slide.acc g n
+'Rake.Direct.acc_eq' depends on axioms: [propext, Quot.sound]
+Rake.Direct.cap_sum : ∀ (n : Nat), Rake.Slide.acc Rake.Radius.cap n = n * n
+'Rake.Direct.cap_sum' depends on axioms: [propext, Quot.sound]
+Rake.Direct.gate_cost : ∀ (p n : Nat),
+  p * p + Rake.Slide.acc (fun i => Rake.Radius.cap (p + Rake.Direct.zig n i)) n = (p + n) * (p + n)
+'Rake.Direct.gate_cost' depends on axioms: [propext, Quot.sound]
+@Rake.Direct.payment : ∀ {n p m : Nat},
+  m < 2 * n →
+    n ≤ p →
+      p * p ≤
+        Rake.Slide.acc (Rake.Slide.Layout.pay (2 * p - (m + 1))) p +
+          Rake.Slide.acc (fun i => Min.min (m - 1) (2 * Rake.Direct.zig n i + 1)) n
+'Rake.Direct.payment' depends on axioms: [propext, Quot.sound]
+Rake.all_budgets : ∀ (k : Nat), Rake.Trim.P k
+'Rake.all_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.original : Rake.Target
+'Rake.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.GraphTarget : Prop
+'Rake.GraphTarget' does not depend on any axioms
+Rake.graph_original : Rake.GraphTarget
+'Rake.graph_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rake.AllBudgets : Prop
+'Rake.AllBudgets' does not depend on any axioms
+exit 0
+checked declarations 616
