@@ -1,0 +1,6 @@
+name = "Rake"
+version = "0.1.0"
+defaultTargets = ["Rake"]
+
+[[lean_lib]]
+name = "Rake"
